@@ -90,7 +90,7 @@ export function DrugCombobox({ onPick, inList }: { onPick: (id: string) => void;
           onFocus={() => setOpen(true)}
           onBlur={() => window.setTimeout(() => setOpen(false), 120)}
           onKeyDown={onKey}
-          className="min-h-[56px] w-full rounded-lg border border-border bg-surface pe-4 ps-12 text-lg text-text shadow-sm transition-colors placeholder:text-muted focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-focus"
+          className="min-h-[56px] w-full rounded-lg border border-field bg-surface pe-4 ps-12 text-lg text-text shadow-sm transition-colors placeholder:text-muted focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-focus"
         />
       </div>
       <p id={`${uid}-count`} className="sr-only" aria-live="polite">
@@ -101,7 +101,7 @@ export function DrugCombobox({ onPick, inList }: { onPick: (id: string) => void;
         role="listbox"
         aria-label={t.searchLabel}
         hidden={!show || hits.length === 0}
-        className="absolute inset-x-0 top-full z-30 mt-2 max-h-80 overflow-auto rounded-lg border border-border bg-surface p-1 shadow-lg"
+        className="absolute inset-x-0 top-full z-30 mt-2 max-h-80 overflow-auto rounded-lg border border-field bg-surface p-1 shadow-lg"
       >
         {hits.map((h, i) => {
           const already = inList.includes(h.drug.id);
@@ -136,7 +136,7 @@ export function DrugCombobox({ onPick, inList }: { onPick: (id: string) => void;
         })}
       </ul>
       {show && hits.length === 0 && (
-        <div className="absolute inset-x-0 top-full z-30 mt-2 rounded-lg border border-border bg-surface p-4 text-sm shadow-lg">
+        <div className="absolute inset-x-0 top-full z-30 mt-2 rounded-lg border border-field bg-surface p-4 text-sm shadow-lg">
           <p>{t.noMatch}</p>
           <Link to={{ page: "library" }} className="link mt-2 inline-block">{t.browseList}</Link>
         </div>

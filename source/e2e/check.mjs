@@ -183,7 +183,7 @@ const checkBtn = (p) => p.locator("button.btn-accent");
 }
 
 // 6. Themes: severity readable without colour, contrast mode outlines, screenshots
-for (const [theme, label] of [["light", "فاتح سريري"], ["dark", "مناوبة ليلية"], ["contrast", "تباين عالٍ"]]) {
+for (const [theme, label] of [["clinical", "أزرق سريري"], ["teal", "أخضر مزرق عميق"], ["violet", "بنفسجي مزرق هادئ"], ["sage", "مريمية"], ["sand", "رملي"], ["contrast", "تباين عالٍ"]]) {
   const p = await open();
   await p.getByRole("button", { name: "العرض" }).click();
   await p.getByRole("radio", { name: label }).check();
@@ -268,8 +268,9 @@ for (const vp of [{ width: 390, height: 844 }, { width: 1280, height: 900 }]) {
   await checkBtn(p).click();
   await p.waitForTimeout(500);
   ok("Works with storage blocked", errs.length === 0 && (await p.locator("article.pair-card").count()) === 1, errs.join(" "));
-  ok("First visit follows system dark preference", (await p.evaluate(() => document.documentElement.dataset.theme)) === "dark");
+  ok("First visit gets the light default (Clinical Blue) even with a dark system setting", (await p.evaluate(() => document.documentElement.dataset.theme)) === "clinical");
   await p.getByRole("button", { name: "العرض" }).click();
+  ok("Display panel says settings will not be remembered when storage is blocked", await p.getByText("لن يتذكر هذا المتصفح إعداداتك").isVisible());
   const before = await p.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize));
   await p.getByRole("radio", { name: "خط أكبر" }).check({ force: true });
   const after = await p.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize));

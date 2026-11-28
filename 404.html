@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-theme="light" data-text="md">
+<html lang="ar" dir="rtl" data-theme="clinical" data-text="md">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -16,7 +16,7 @@
       (function () {
         var d = document.documentElement, get = function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
         var t = get("ic-theme"), s = get("ic-text"), l = get("ic-lang");
-        if (t !== "light" && t !== "dark" && t !== "contrast") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        if (["clinical", "teal", "violet", "sage", "sand", "contrast"].indexOf(t) < 0) t = "clinical";
         d.dataset.theme = t;
         if (s === "sm" || s === "md" || s === "lg") d.dataset.text = s;
         if (l === "en") { d.lang = "en"; d.dir = "ltr"; }
@@ -37,8 +37,8 @@
         "about": { "@type": "MedicalEntity", "name": "Drug interactions" }
       }
     </script>
-    <script type="module" crossorigin src="/InteractCheck/assets/index-B8uFWyKe.js"></script>
-    <link rel="stylesheet" crossorigin href="/InteractCheck/assets/index-DGP0dzRf.css">
+    <script type="module" crossorigin src="/InteractCheck/assets/index-SHQ-VL5H.js"></script>
+    <link rel="stylesheet" crossorigin href="/InteractCheck/assets/index-w_QeJKms.css">
   </head>
   <body>
     <div id="root"></div>
