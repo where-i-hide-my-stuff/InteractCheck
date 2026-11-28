@@ -1,0 +1,814 @@
+[
+ {
+  "id": "warfarin",
+  "generic": "Warfarin",
+  "ar": "وارفارين",
+  "brands": [
+   "Coumadin",
+   "Jantoven",
+   "Marevan"
+  ],
+  "class": {
+   "en": "Anticoagulant",
+   "ar": "مضاد تخثر"
+  },
+  "label": {
+   "setId": "2fb8b8d5-f643-4069-8e47-5eae31a8fbc8",
+   "labelDate": "20260629",
+   "title": "WARFARIN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Concomitant use of drugs that increase bleeding risk, antibiotics, antifungals, botanical (herbal) products, and inhibitors and inducers of CYP2C9, 1A2, or 3A4.  Consult labeling of all concurrently used drugs for complete information about interactions with warfarin sodium or increased risks for bleeding.  7.1 General Information Drugs may interact with warfarin sodium through pharmacodynamic or pharmacokinetic mechanisms. Pharmacodynamic mechanisms for drug interactions with warfarin sodium are synergism (impaired hemostasis, reduced clotting factor synthesis), competitive antagonism (vitamin K), and alteration of the physiologic control loop for vitamin K metabolism (hereditary resistance). Pharmacokinetic mechanisms for drug interactions with warfarin sodium are mainly enzyme induction, enzyme inhibition, and reduced plasma protein binding. It is important to note that some drugs may interact by more than one mechanism. More frequent INR monitoring should be performed when starting or stopping other drugs, including botanicals, or when changing dosages of other drugs, including drugs intended for short-term use (e.g., antibiotics, antifungals, corticosteroids). Consult the labeling of all concurrently used drugs to obtain further information about interactions with warfarin sodium or adverse reactions pertaining to bleeding. 7.2 CYP450 Interactions CYP450 isozymes involved in the metabolism of warfarin include CYP2C9, 2C19, 2C8, 2C18, 1A2, and 3A4. The more potent warfarin S -enantiomer is metabolized by CYP2C9 while the R -enantiomer is metabolized by CYP1A2 and 3A4. Inhibitors of CYP2C9, 1A2, and/or 3A4 have the potential to increase the effect (increase INR) of warfarin by increasing the exposure of warfarin. Inducers of CYP2C9, 1A2, and/or 3A4 have the potential to decrease the effect (decrease INR) of warfarin by decreasing the exposure of warfarin. Examples of inhibitors and inducers of CYP2C9, 1A2, and 3A4 are below in Table 2; however, this list should not be considered all-inclusive. Consult the labeling of all concurrently used drugs to obtain further information about CYP450 interaction potential. The CYP450 inhibition and induction potential should be considered when starting, stopping, or changing dose of concomitant medications. Closely monitor INR if a concomitant drug is a CYP2C9, 1A2, and/or 3A4 inhibitor or inducer. ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "aspirin",
+  "generic": "Aspirin",
+  "ar": "أسبرين",
+  "brands": [
+   "Bayer Aspirin",
+   "Aspegic",
+   "Ecotrin"
+  ],
+  "class": {
+   "en": "Antiplatelet / NSAID",
+   "ar": "مضاد صفيحات / مضاد التهاب غير ستيرويدي"
+  },
+  "label": {
+   "setId": "03774690-662b-1c30-e063-6294a90a3488",
+   "labelDate": "20261104",
+   "title": "ASPIRIN",
+   "productType": "HUMAN OTC DRUG",
+   "section": "Ask a doctor or pharmacist before use",
+   "text": "Ask a doctor or pharmacist before use if you are taking a prescription drug for diabetes, gout, or arthritis under a doctor's care for any serious condition taking any other drug",
+   "truncated": false
+  }
+ },
+ {
+  "id": "ibuprofen",
+  "generic": "Ibuprofen",
+  "ar": "إيبوبروفين",
+  "brands": [
+   "Advil",
+   "Motrin",
+   "Brufen",
+   "Nurofen"
+  ],
+  "class": {
+   "en": "NSAID (pain reliever)",
+   "ar": "مضاد التهاب غير ستيرويدي (مسكّن)"
+  },
+  "label": {
+   "setId": "0cb73c19-a7cb-4ad9-9aa5-c24afb80d6d8",
+   "labelDate": "20260720",
+   "title": "IBUPROFEN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions ACE-inhibitors Reports suggest that NSAIDs may diminish the antihypertensive effect of ACE-inhibitors. This interaction should be given consideration in patients taking NSAIDs concomitantly with ACE-inhibitors. Aspirin Pharmacodynamic studies have demonstrated interference with the antiplatelet activity of aspirin when ibuprofen 400 mg, given three times daily, is administered with enteric-coated low-dose aspirin. The interaction exists even following a once-daily regimen of ibuprofen 400 mg, particularly when ibuprofen is dosed prior to aspirin. The interaction is alleviated if immediate-release low-dose aspirin is dosed at least 2 hours prior to a once daily regimen of ibuprofen; however, this finding cannot be extended to enteric-coated low-dose aspirin. Because there may be an increased risk of cardiovascular events due to the interference of ibuprofen with the antiplatelet effect of aspirin, for patients taking low-dose aspirin for cardio protection who require analgesics, consider use of an NSAID that does not interfere with the antiplatelet effect of aspirin, or non-NSAID analgesics, where appropriate. When ibuprofen tablets are administered with aspirin, its protein binding is reduced, although the clearance of free ibuprofen tablets is not altered. The clinical significance of this interaction is not known; however, as with other NSAIDs, concomitant administration of ibuprofen and aspirin is not generally recommended because of the potential for increased adverse effects. Diuretics Clinical studies, as well as postmarketing observations, have shown that ibuprofen tablets can reduce the natriuretic effect-of furosemide and thiazides in some patients. This response has been attributed to inhibition of renal prostaglandin synthesis. During concomitant therapy with NSAIDs, the patient should be observed closely for signs of renal failure (see WARNINGS, Renal Effects ), as well as to assure diuretic efficacy. Lithium Ibuprofen produced an elevation of plasma lithium levels and a reduction in renal lithium clearance in a study of eleven normal volunteers. The mean minimum lithium concentration increased 15% and the renal clearance of lithium was decreased by 19% during this period of concomitant drug administration. This effect has been attributed to inhibition of renal prostaglandin synthesis by ibuprofen. Thus, when ibuprofen and lithi",
+   "truncated": true
+  }
+ },
+ {
+  "id": "clopidogrel",
+  "generic": "Clopidogrel",
+  "ar": "كلوبيدوغريل",
+  "brands": [
+   "Plavix"
+  ],
+  "class": {
+   "en": "Antiplatelet",
+   "ar": "مضاد صفيحات"
+  },
+  "label": {
+   "setId": "0d010775-1160-4b2e-a928-563a02edd191",
+   "labelDate": "20250723",
+   "title": "CLOPIDOGREL",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS CYP2C19 inducers: Increases levels of clopidogrel active metabolite and increases platelet inhibition.  Opioids: Decreased exposure to clopidogrel. Consider use of parenteral antiplatelet agent.  Nonsteroidal anti-inflammatory drugs (NSAIDs), warfarin, selective serotonin and serotonin norepinephrine reuptake inhibitors (SSRIs, SNRIs): Increases risk of bleeding.  Other Antiplatelet Agents: Increases the risk of bleeding due to an additive effect.  Repaglinide (CYP2C8 substrates): Increases substrate plasma concentrations.  7.1 CYP2C19 Inducers Since clopidogrel is metabolized to its active metabolite partly by CYP2C19, use of drugs that induce the activity of this enzyme would be expected to result in increased drug levels of the active metabolite of clopidogrel. Rifampin strongly induces CYP2C19 resulting to both an increase level of clopidogrel active metabolite and platelet inhibition, which in particular might potentiate the risk of bleeding. As a precaution, avoid concomitant use of strong CYP2C19 inducers. 7.2 CYP2C19 Inhibitors Clopidogrel is metabolized to its active metabolite in part by CYP2C19. Concomitant use of drugs that inhibit the activity of this enzyme results in reduced plasma concentrations of the active metabolite of clopidogrel and a reduction in platelet inhibition. Omeprazole or Esomeprazole Avoid concomitant use of clopidogrel with omeprazole or esomeprazole. In clinical studies, omeprazole was shown to reduce significantly the antiplatelet activity of clopidogrel when given concomitantly or 12 hours apart. A similar reduction in antiplatelet activity was observed with esomeprazole when given concomitantly with clopidogrel. Dexlansoprazole, lansoprazole and pantoprazole had less effect on the antiplatelet activity of clopidogrel than did omeprazole or esomeprazole. 7.3 Opioids As with other oral P2Y 12 inhibitors, co-administration of opioid agonists delay and reduce the absorption of clopidogrel, presumably because of slowed gastric emptying, resulting in reduced exposure to its metabolites. Consider the use of a parenteral antiplatelet agent in acute coronary syndrome patients requiring co-administration of morphine or other opioid agonists. 7.4 Nonsteroidal Anti-inflammatory Drugs (NSAIDs) Co-administration of clopidogrel and NSAIDs increases the risk of gastrointestinal bleeding. 7.5 Warfarin (CYP2C9 Substrat",
+   "truncated": true
+  }
+ },
+ {
+  "id": "simvastatin",
+  "generic": "Simvastatin",
+  "ar": "سيمفاستاتين",
+  "brands": [
+   "Zocor"
+  ],
+  "class": {
+   "en": "Statin (cholesterol)",
+   "ar": "ستاتين (للكوليسترول)"
+  },
+  "label": {
+   "setId": "0ccb324f-877d-4f32-a769-7cd1637b7fad",
+   "labelDate": "20260323",
+   "title": "SIMVASTATIN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS See full prescribing information for details regarding concomitant use of simvastatin with other drugs or grapefruit juice that increase the risk of myopathy and rhabdomyolysis.  Coumarin Anticoagulants: Obtain INR before simvastatin initiation and monitor INR during simvastatin dosage initiation or adjustment.  Digoxin: During simvastatin initiation, monitor digoxin levels.  7.1 Drug Interactions that Increase the Risk of Myopathy and Rhabdomyolysis with Simvastatin Simvastatin is a substrate of CYP3A4 and of the transport protein OATP1B1. Simvastatin exposure can be significantly increased with concomitant administration of inhibitors of CYP3A4 and OATP1B1. Table 2 includes a list of drugs that increase the risk of myopathy and rhabdomyolysis when used concomitantly with simvastatin and instructions for preventing or managing them. Table 2: Drug Interactions that Increase the Risk of Myopathy and Rhabdomyolysis with Simvastatin Strong CYP3A4 inhibitors Clinical Impact: Simvastatin is a substrate of CYP3A4. Concomitant use of strong CYP3A4 inhibitors with simvastatin increases simvastatin exposure and increases the risk of myopathy and rhabdomyolysis, particularly with higher simvastatin dosages. Intervention: Concomitant use of strong CYP3A4 inhibitors with Simvastatin is contraindicated. If treatment with a CYP3A4 inhibitor is unavoidable, suspend simvastatin during the course of strong CYP3A4 inhibitor treatment. Examples: Select azole anti-fungals (e.g., itraconazole, ketoconazole, posaconazole, and voriconazole), select macrolide antibiotics (e.g., erythromycin and clarithromycin), select HIV protease inhibitors (e.g., nelfinavir, ritonavir, and darunavir/ritonavir), select HCV protease inhibitors (e.g., boceprevir and telaprevir), cobicistat-containing products, and nefazodone. Cyclosporine, Danazol, or Gemfibrozil Clinical Impact: The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine, danazol, or gemfibrozil with simvastatin. Gemfibrozil may cause myopathy when given alone. Intervention: Concomitant use of cyclosporine, danazol, or gemfibrozil with simvastatin is contraindicated. Amiodarone, Dronedarone, Ranolazine, or Calcium Channel Blockers Clinical Impact: The risk of myopathy and rhabdomyolysis is increased by concomitant use of amiodarone, dronedarone, ranolazine, or calcium channel blocke",
+   "truncated": true
+  }
+ },
+ {
+  "id": "atorvastatin",
+  "generic": "Atorvastatin",
+  "ar": "أتورفاستاتين",
+  "brands": [
+   "Lipitor"
+  ],
+  "class": {
+   "en": "Statin (cholesterol)",
+   "ar": "ستاتين (للكوليسترول)"
+  },
+  "label": {
+   "setId": "09c6c750-ae05-459f-83e8-4a9e4fd85212",
+   "labelDate": "20260923",
+   "title": "ATORVASTATIN CALCIUM",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS See full prescribing information for details regarding concomitant use of atorvastatin calcium with other drugs or grapefruit juice that increase the risk of myopathy and rhabdomyolysis. Rifampin: May reduce atorvastatin plasma concentrations. Administer simultaneously with atorvastatin. Oral Contraceptives: May increase plasma levels of norethindrone and ethinyl estradiol; consider this effect when selecting an oral contraceptive. Digoxin: May increase digoxin plasma levels; monitor patients appropriately. 7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin Calcium Atorvastatin calcium is a substrate of CYP3A4 and transporters (e.g., OATP1B1/1B3, P-gp, or BCRP). Atorvastatin calcium plasma levels can be significantly increased with concomitant administration of inhibitors of CYP3A4 and transporters. Table 2 includes a list of drugs that may increase exposure to atorvastatin and may increase the risk of myopathy and rhabdomyolysis when used concomitantly and instructions for preventing or managing them. Table 2: Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin Calcium Cyclosporine or Gemfibrozil Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin calcium and cyclosporine, an inhibitor of CYP3A4 and OATP1B1. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin calcium. Intervention: Concomitant use of cyclosporine or gemfibrozil with atorvastatin calcium is not recommended. Anti-Viral Medications Clinical Impact: Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin calcium with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2). Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin calcium. Intervention: Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatin calcium is not recommended. In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. In patients taking s",
+   "truncated": true
+  }
+ },
+ {
+  "id": "clarithromycin",
+  "generic": "Clarithromycin",
+  "ar": "كلاريثرومايسين",
+  "brands": [
+   "Biaxin",
+   "Klacid"
+  ],
+  "class": {
+   "en": "Macrolide antibiotic",
+   "ar": "مضاد حيوي ماكروليد"
+  },
+  "label": {
+   "setId": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+   "labelDate": "20261112",
+   "title": "CLARITHROMYCIN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Co-administration of clarithromycin is known to inhibit CYP3A, and a drug primarily metabolized by CYP3A may be associated with elevations in drug concentrations that could increase or prolong both therapeutic and adverse effects of the concomitant drug. Clarithromycin should be used with caution in patients receiving treatment with other drugs known to be CYP3A enzyme substrates, especially if the CYP3A substrate has a narrow safety margin (e.g., carbamazepine) and/or the substrate is extensively metabolized by this enzyme. Adjust dosage when appropriate and monitor serum concentrations of drugs primarily metabolized by CYP3A closely in patients concurrently receiving clarithromycin. Table 8: Clinically Significant Drug Interactions with Clarithromycin Drugs That Are Affected By Clarithromycin Drug(s) with Pharmacokinetics Affected by Clarithromycin Recommendation Comments Antiarrhythmics: Disopyramide Quinidine Dofetilide Amiodarone Sotalol Procainamide Not Recommended Disopyramide, Quinidine: There have been postmarketing reports of torsades de pointes occurring with concurrent use of clarithromycin and quinidine or disopyramide. Electrocardiograms should be monitored for QTc prolongation during coadministration of clarithromycin with these drugs. Serum concentrations of these medications should also be monitored. There have been spontaneous or published reports of CYP3A based interactions of clarithromycin with disopyramide and quinidine. There have been postmarketing reports of hypoglycemia with the concomitant administration of clarithromycin and disopyramide. Therefore, blood glucose levels should be monitored during concomitant administration of clarithromycin and disopyramide. Digoxin Use With Caution Digoxin: Digoxin is a substrate for P-glycoprotein (Pgp) and clarithromycin is known to inhibit Pgp. When clarithromycin and digoxin are co-administered, inhibition of Pgp by clarithromycin may lead to increased exposure of digoxin. Elevated digoxin serum concentrations in patients receiving clarithromycin and digoxin concomitantly have been reported in postmarketing surveillance. Some patients have shown clinical signs consistent with digoxin toxicity, including potentially fatal arrhythmias. Monitoring of serum digoxin concentrations should be considered, especially for patients with digoxin concentrations in the upper therapeutic",
+   "truncated": true
+  }
+ },
+ {
+  "id": "fluconazole",
+  "generic": "Fluconazole",
+  "ar": "فلوكونازول",
+  "brands": [
+   "Diflucan"
+  ],
+  "class": {
+   "en": "Antifungal",
+   "ar": "مضاد فطريات"
+  },
+  "label": {
+   "setId": "126406ae-1fdc-df20-e063-6294a90a2718",
+   "labelDate": "20261112",
+   "title": "FLUCONAZOLE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interaction Studies (See PRECAUTIONS, Drug Interactions) Oral contraceptives: Oral contraceptives were administered as a single dose both before and after the oral administration of fluconazole 50 mg once daily for 10 days in 10 healthy women. There was no significant difference in ethinyl estradiol or levonorgestrel AUC after the administration of 50 mg of fluconazole. The mean increase in ethinyl estradiol AUC was 6% (range: –47 to 108%) and levonorgestrel AUC increased 17% (range: –33 to 141%). In a second study, twenty-five normal females received daily doses of both 200 mg fluconazole tablets or placebo for two, ten-day periods. The treatment cycles were one month apart with all subjects receiving fluconazole during one cycle and placebo during the other. The order of study treatment was random. Single doses of an oral contraceptive tablet containing levonorgestrel and ethinyl estradiol were administered on the final treatment day (Day 10) of both cycles. Following administration of 200 mg of fluconazole, the mean percentage increase of AUC for levonorgestrel compared to placebo was 25% (range: –12 to 82%) and the mean percentage increase for ethinyl estradiol compared to placebo was 38% (range: –11 to 101%). Both of these increases were statistically significantly different from placebo. A third study evaluated the potential interaction of once-weekly dosing of fluconazole 300 mg to 21 normal females taking an oral contraceptive containing ethinyl estradiol and norethindrone. In this placebo-controlled, double-blind, randomized, two-way crossover study carried out over three cycles of oral contraceptive treatment, fluconazole dosing resulted in small increases in the mean AUCs of ethinyl estradiol and norethindrone compared to similar placebo dosing. The mean AUCs of ethinyl estradiol and norethindrone increased by 24% (95% C.I. range: 18 to 31%) and 13% (95% C.I. range: 8 to 18%), respectively, relative to placebo. Fluconazole treatment did not cause a decrease in the ethinyl estradiol AUC of any individual subject in this study compared to placebo dosing. The individual AUC values of norethindrone decreased very slightly (<5%) in 3 of the 21 subjects after fluconazole treatment. Cimetidine: Fluconazole 100 mg was administered as a single oral dose alone and two hours after a single dose of cimetidine 400 mg to six healthy male volunteers. After ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "amiodarone",
+  "generic": "Amiodarone",
+  "ar": "أميودارون",
+  "brands": [
+   "Cordarone",
+   "Pacerone"
+  ],
+  "class": {
+   "en": "Antiarrhythmic (heart rhythm)",
+   "ar": "مضاد اضطراب النظم (لنظم القلب)"
+  },
+  "label": {
+   "setId": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+   "labelDate": "20261111",
+   "title": "AMIODARONE HYDROCHLORIDE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Amiodarone is a substrate for CYP3A and CYP2C8, so inhibitors and inducers affect amiodarone exposure  Amiodarone inhibits p-glycoprotein and CYP1A2, CYP2C9, CYP2D6, and CYP3A, increasing exposure to other drugs  7.1 Pharmacodynamic Interactions Drugs Prolonging the QT Interval Co-administration of drugs prolonging the QT interval (such as class I and III antiarrhythmics, lithium, certain phenothiazines, tricyclic antidepressants, certain fluoroquinolone and macrolide antibiotics, azole antifungals, halogenated inhalation anesthetic agents) increases the risk of Torsade de Pointes. In general, avoid concomitant use of drugs that prolong the QT interval. Drugs That Slow Heart Rate Concomitant use of drugs with depressant effects on the sinus and AV nodes (e.g., digoxin, beta blockers, verapamil, diltiazem, ivabradine, clonidine) can potentiate the electrophysiologic and hemodynamic effects of amiodarone, resulting in bradycardia, sinus arrest, and AV block. Monitor heart rate in patients on amiodarone and concomitant drugs that slow heart rate. 7.2 Pharmacokinetic Interactions Effect of Other Drugs on Amiodarone Amiodarone is metabolized to the active metabolite desethylamiodarone (DEA) by the cytochrome P450 (CYP450) enzyme group, specifically CYP3A and CYP2C8. Amiodarone has the potential for interactions with drugs or substances that may be substrates, inhibitors or inducers of CYP450 enzymes (e.g., inhibitors such as protease inhibitors, grapefruit juice, certain fluoroquinolone and macrolide antibiotics, azole antifungals and inducers such as St. John’s Wort ) or P-glycoprotein. In view of the long and variable half- life of amiodarone, potential for drug interactions exists not only with concomitant medications but also with drugs administered after discontinuation of amiodarone. Patients should avoid grapefruit juice beverages while taking amiodarone because exposure to amiodarone is significantly increased. Effect of amiodarone on other drugs Amiodarone and DEA are inhibitors of P-glycoprotein and certain CYP450 enzymes, including CYP1A2, CYP2C9, CYP2D6, and CYP3A. Antiarrhythmics The metabolism of quinidine, procainamide, and flecainide can be inhibited by amiodarone. In general, initiate any added antiarrhythmic drug at a lower than usual dose and monitor the patient carefully. During transfer to oral amiodarone, reduce the dose ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "digoxin",
+  "generic": "Digoxin",
+  "ar": "ديجوكسين",
+  "brands": [
+   "Lanoxin"
+  ],
+  "class": {
+   "en": "Cardiac glycoside (heart)",
+   "ar": "غليكوزيد قلبي"
+  },
+  "label": {
+   "setId": "2636527a-1ecd-455f-a928-19549ac83fa1",
+   "labelDate": "20260414",
+   "title": "DIGOXIN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Digoxin has a narrow therapeutic index, increased monitoring of serum digoxin concentrations and for potential signs and symptoms of clinical toxicity is necessary when initiating, adjusting, or discontinuing drugs that may interact with digoxin. Prescribers should consult the prescribing information of any drug which is co-prescribed with digoxin for potential drug interaction information. PGP Inducers/Inhibitors: Drugs that induce or inhibit PGP have the potential to alter digoxin pharmacokinetics.  The potential for drug-drug interactions must be considered prior to and during drug therapy. See full prescribing information.  7.1 P-Glycoprotein (PGP) Inducers/Inhibitors Digoxin is a substrate of P-glycoprotein, at the level of intestinal absorption, renal tubular section and biliary-intestinal secretion. Therefore, drugs that induce/inhibit P-glycoprotein have the potential to alter digoxin pharmacokinetics. 7.2 Pharmacokinetic Drug Interactions NA = Not available/reported Digoxin concentrations increased greater than 50% Digoxin Serum Concentration Increase Digoxin AUC Increase Recommendations Amiodarone 70% NA Measure serum digoxin concentrations before initiating concomitant drugs. Reduce digoxin concentrations by decreasing dose by approximately 30 to 50% or by modifying the dosing frequency and continue monitoring. Captopril 58% 39% Clarithromycin NA 70% Dronedarone NA 150% Gentamicin 129 to 212% NA Erythromycin 100% NA Itraconazole 80% NA Lapatinib NA 180% Propafenone NA 60 to 270% Quinidine 100% NA Ranolazine 50% NA Ritonavir NA 86% Telaprevir 50% 85% Tetracycline 100% NA Verapamil 50 to 75% NA Digoxin concentrations increased less than 50% Atorvastatin 22% 15% Measure serum digoxin concentrations before initiating concomitant drugs. Reduce digoxin concentrations by decreasing the dose by approximately 15 to 30% or by modifying the dosing frequency and continue monitoring. Carvedilol 16% 14% Conivaptan 33% 43% Diltiazem 20% NA Indomethacin 40% NA Mirabegron 29% 27% Nefazodone 27% 15% Nifedipine 45% NA Propantheline 24% 24% Quinine NA 33% Rabeprazole 29% 19% Saquinavir 27% 49% Spironolactone 25% NA Telmisartan 20 to 49% NA Ticagrelor 31% 28% Tolvaptan 30% 20% Trimethoprim 22 to 28% NA Digoxin concentrations increased, but magnitude is unclear Alprazolam, azithromycin, cyclosporine, diclofenac, diphenoxylate, epoprostenol, esomepra",
+   "truncated": true
+  }
+ },
+ {
+  "id": "verapamil",
+  "generic": "Verapamil",
+  "ar": "فيراباميل",
+  "brands": [
+   "Calan",
+   "Isoptin"
+  ],
+  "class": {
+   "en": "Calcium channel blocker",
+   "ar": "حاصر قنوات الكالسيوم"
+  },
+  "label": {
+   "setId": "1c993365-1b62-4524-e781-d307f28f63bc",
+   "labelDate": "20260709",
+   "title": "VERAPAMIL HYDROCHLORIDE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions: (See WARNINGS: Concomitant Antiarrhythmic Therapy.) Verapamil hydrochloride injection has been used concomitantly with other cardioactive drugs (especially digitalis) without evidence of serious negative drug interactions. In rare instances, including when patients with severe cardiomyopathy, congestive heart failure, or recent myocardial infarction were given intravenous beta-adrenergic blocking agents or disopyramide concomitantly with intravenous verapamil, serious adverse effects have occurred. Concomitant use of verapamil hydrochloride with β-adrenergic blockers may result in an exaggerated hypotensive response. Such an effect was observed in one study, following the concomitant administration of verapamil and prazosin. It may be necessary to decrease the dose of verapamil and/or dose of the neuromuscular blocking agent when the drugs are used concomitantly. As verapamil is highly bound to plasma proteins, it should be administered with caution to patients receiving other highly protein-bound drugs. Other Cimetidine: The interaction between cimetidine and chronically administered verapamil has not been studied. In acute studies of healthy volunteers, clearance of verapamil was either reduced or unchanged. Lithium: Increased sensitivity to the effects of lithium (neurotoxicity) has been reported during concomitant verapamil-lithium therapy with either no change or an increase in serum lithium levels. The addition of verapamil, however, has also resulted in the lowering of serum lithium levels in patients receiving chronic stable oral lithium. Patients receiving both drugs must be monitored carefully. Carbamazepine: Verapamil therapy may increase carbamazepine concentrations during combined therapy. This may produce carbamazepine side effects such as diplopia, headache, ataxia, or dizziness. Rifampin: Therapy with rifampin may markedly reduce oral verapamil bioavailability. Phenobarbital: Phenobarbital therapy may increase verapamil clearance. Cyclosporin: Verapamil therapy may increase serum levels of cyclosporin. Inhalation Anesthetics: Animal experiments have shown that inhalation anesthetics depress cardiovascular activity by decreasing the inward movement of calcium ions. When used concomitantly, inhalation anesthetics and calcium antagonists (such as verapamil) should be titrated carefully to avoid excessive cardiovascular depress",
+   "truncated": true
+  }
+ },
+ {
+  "id": "metoprolol",
+  "generic": "Metoprolol",
+  "ar": "ميتوبرولول",
+  "brands": [
+   "Lopressor",
+   "Toprol-XL",
+   "Betaloc"
+  ],
+  "class": {
+   "en": "Beta blocker",
+   "ar": "حاصر بيتا"
+  },
+  "label": {
+   "setId": "00940cc5-d2eb-4841-9138-de97d7b1c674",
+   "labelDate": "20260727",
+   "title": "METOPROLOL",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS • Catecholamine-depleting drugs may have an additive effect when given with beta-blocking agents.  • Patients may be unresponsive to the usual doses of epinephrine used to treat allergic reaction.  • CYP2D6 Inhibitors are likely to increase metoprolol concentration.  • Concomitant use of glycosides, clonidine, and diltiazem and verapamil with beta-blockers can increase the risk of bradycardia.  • Beta-blockers including metoprolol, may exacerbate the rebound hypertension that can follow the withdrawal of clonidine.  7.1 Catecholamine Depleting Drugs Catecholamine depleting drugs (e.g., reserpine, monoamine oxidase (MAO) inhibitors) may have an additive effect when given with beta-blocking agents. Observe patients treated with metoprolol tartrate plus a catecholamine depletor for evidence of hypotension or marked bradycardia, which may produce vertigo, syncope, or postural hypotension. 7.2 Epinephrine While taking beta-blockers, patients with a history of severe anaphylactic reactions to a variety of allergens may be more reactive to repeated challenge and may be unresponsive to the usual doses of epinephrine used to treat an allergic reaction. 7.3 CYP2D6 Inhibitors Drugs that are strong inhibitors of CYP2D6 such as quinidine, fluoxetine, paroxetine, and propafenone were shown to double metoprolol concentrations. While there is no information about moderate or weak inhibitors, these too are likely to increase metoprolol concentration. Increases in plasma concentration decrease the cardioselectivity of metoprolol. Monitor patients closely, when the combination cannot be avoided. 7.4 Negative Chronotropes Digitalis glycosides, clonidine, diltiazem and verapamil slow atrioventricular conduction and decrease heart rate. Concomitant use with beta-blockers can increase the risk of bradycardia. If clonidine and a beta-blocker, such as metoprolol are coadministered, withdraw the beta-blocker several days before the gradual withdrawal of clonidine because beta-blockers may exacerbate the rebound hypertension that can follow the withdrawal of clonidine. If replacing clonidine by beta-blocker therapy, delay the introduction of beta-blockers for several days after clonidine administration has stopped.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "sertraline",
+  "generic": "Sertraline",
+  "ar": "سيرترالين",
+  "brands": [
+   "Zoloft",
+   "Lustral"
+  ],
+  "class": {
+   "en": "SSRI antidepressant",
+   "ar": "مضاد اكتئاب (مثبط استرداد السيروتونين)"
+  },
+  "label": {
+   "setId": "03e1f274-fa9a-4461-b7c9-31ba6428c107",
+   "labelDate": "20260330",
+   "title": "SERTRALINE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Protein-bound drugs: Monitor for adverse reactions and reduce dosage of sertraline hydrochloride or other protein-bound drugs (e.g., warfarin) as warranted.  CYP2D6 substrates: Reduce dosage of drugs metabolized by CYP2D6.  7.1 Clinically Significant Drug Interactions Table 5 includes clinically significant drug interactions with sertraline hydrochloride. Table 5. Clinically Significant Drug Interactions with Sertraline Hydrochloride Monoamine Oxidase Inhibitors (MAOIs) Clinical Impact: The concomitant use of SSRIs including sertraline hydrochloride and MAOIs increases the risk of serotonin syndrome. Intervention: Sertraline hydrochloride is contraindicated in patients taking MAOIs, including MAOIs such as linezolid or intravenous methylene blue. Examples: selegiline, tranylcypromine, isocarboxazid, phenelzine, linezolid, methylene blue Pimozide Clinical Impact: Increased plasma concentrations of pimozide, a drug with a narrow therapeutic index, may increase the risk of QTc prolongation and ventricular arrhythmias. Intervention: Concomitant use of pimozide and sertraline hydrochloride is contraindicated. Other Serotonergic Drugs Clinical Impact: The concomitant use of serotonergic drugs with sertraline hydrochloride increases the risk of serotonin syndrome. Intervention: Monitor patients for signs and symptoms of serotonin syndrome, particularly during treatment initiation and dosage increases. If serotonin syndrome occurs, consider discontinuation of sertraline hydrochloride and/or concomitant serotonergic drugs. Examples: Other SSRIs, SNRIs, triptans, tricyclic antidepressants, opioids, lithium, tryptophan, buspirone, amphetamines, and St. John's Wort. Drugs that Interfere with Hemostasis (antiplatelet agents and anticoagulants) Clinical Impact: The concurrent use of an antiplatelet agent or anticoagulant with sertraline hydrochloride may potentiate the risk of bleeding. Intervention: Inform patients of the increased risk of bleeding associated with the concomitant use of sertraline hydrochloride and antiplatelet agents and anticoagulants. For patients taking warfarin, carefully monitor the international normalized ratio. Examples: aspirin, clopidogrel, heparin, warfarin Drugs Highly Bound to Plasma Protein Clinical Impact: Sertraline hydrochloride is highly bound to plasma protein. The concomitant use of sertraline hydrochloride with a",
+   "truncated": true
+  }
+ },
+ {
+  "id": "fluoxetine",
+  "generic": "Fluoxetine",
+  "ar": "فلوكسيتين",
+  "brands": [
+   "Prozac"
+  ],
+  "class": {
+   "en": "SSRI antidepressant",
+   "ar": "مضاد اكتئاب (مثبط استرداد السيروتونين)"
+  },
+  "label": {
+   "setId": "09fb3100-1e06-4cdc-8016-7e4f5d097490",
+   "labelDate": "20260715",
+   "title": "FLUOXETINE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS As with all drugs, the potential for interaction by a variety of mechanisms (e.g., pharmacodynamic, pharmacokinetic drug inhibition or enhancement, etc.) is a possibility. Monoamine Oxidase Inhibitors (MAOIs):  Drugs Metabolized by CYP2D6: Fluoxetine is a potent inhibitor of CYP2D6 enzyme pathway.  Tricyclic Antidepressants (TCAs): Monitor TCA levels during coadministration with fluoxetine or when fluoxetine has been recently discontinued.  CNS Acting Drugs: Caution should be used when taken in combination with other centrally acting drugs.  Benzodiazepines: Diazepam – increased t ½, alprazolam - further psychomotor performance decrement due to increased levels.  Antipsychotics: Potential for elevation of haloperidol and clozapine levels.  Anticonvulsants: Potential for elevated phenytoin and carbamazepine levels and clinical anticonvulsant toxicity.  Serotonergic Drugs:  Drugs that Interfere with Hemostasis (e.g., NSAIDs, Aspirin, Warfarin): May potentiate the risk of bleeding.  Drugs Tightly Bound to Plasma Proteins: May cause a shift in plasma concentrations.  Olanzapine: When used in combination with fluoxetine, also refer to the Drug Interactions section of the package insert for Symbyax ®.  Drugs that Prolong the QT Interval: Do not use fluoxetine with thioridazine or pimozide. Use with caution in combination with other drugs that prolong the QT interval.  7.1 Monoamine Oxidase Inhibitors (MAOI). 7.2 CNS Acting Drugs Caution is advised if the concomitant administration of fluoxetine and such drugs is required. In evaluating individual cases, consideration should be given to using lower initial doses of the concomitantly administered drugs, using conservative titration schedules, and monitoring of clinical status. 7.3 Serotonergic Drugs. 7.4 Drugs that Interfere with Hemostasis (e.g., NSAIDs, Aspirin, Warfarin) Serotonin release by platelets plays an important role in hemostasis. Epidemiological studies of the case control and cohort design that have demonstrated an association between use of psychotropic drugs that interfere with serotonin reuptake and the occurrence of upper gastrointestinal bleeding have also shown that concurrent use of an NSAID or aspirin may potentiate this risk of bleeding. Altered anticoagulant effects, including increased bleeding, have been reported when SNRIs or SSRIs are coadministered with warfarin. Pati",
+   "truncated": true
+  }
+ },
+ {
+  "id": "citalopram",
+  "generic": "Citalopram",
+  "ar": "سيتالوبرام",
+  "brands": [
+   "Celexa",
+   "Cipram"
+  ],
+  "class": {
+   "en": "SSRI antidepressant",
+   "ar": "مضاد اكتئاب (مثبط استرداد السيروتونين)"
+  },
+  "label": {
+   "setId": "04766f1d-7a69-49ed-8fd3-1a6305505d47",
+   "labelDate": "20260204",
+   "title": "CITALOPRAM",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Table 5 presents clinically important drug interactions with citalopram. Table 5: Clinically Important Drug Interactions with Citalopram Monoamine Oxidase Inhibitors (MAOIs) Clinical Impact Concomitant use of SSRIs, including citalopram, and MAOIs increases the risk of serotonin syndrome. Intervention Citalopram is contraindicated in patients taking MAOIs, including MAOIs such as linezolid or intravenous methylene blue. Pimozide Clinical Impact: Concomitant use of citalopram with pimozide increases plasma concentrations of pimozide, a drug with a narrow therapeutic index, and may increase the risk of QT prolongation and/or ventricular arrhythmias compared to use of citalopram alone. Intervention: Citalopram is contraindicated in patients taking pimozide. Drugs that Prolong the QTc Interval Clinical Impact: Concomitant use of citalopram with drugs that prolong QT can cause additional QT prolongation compared to the use of citalopram alone. Intervention: Avoid concomitant use of citalopram with drugs that prolong the QT interval (citalopram is contraindicated in patients taking pimozide). CYP2C19 Inhibitors Clinical Impact: Concomitant use of citalopram with CYP2C19 inhibitors increases the risk of QT prolongation and/or ventricular arrhythmias compared to the use of citalopram alone. Intervention: The maximum recommended dosage of citalopram is 20 mg daily when used concomitantly with a CYP2C19 inhibitor. Other Serotonergic Drugs Clinical Impact: Concomitant use of citalopram and other serotonergic drugs (including other SSRIs, SNRIs, triptans, tricyclic antidepressants, opioids, lithium, buspirone, amphetamines, tryptophan, and St. John's Wort) increases the risk of serotonin syndrome. Intervention: Monitor patients for signs and symptoms of serotonin syndrome, particularly during citalopram initiation and dosage increases. If serotonin syndrome occurs, consider discontinuation of citalopram and/or concomitant serotonergic drugs. Drugs That Interfere With Hemostasis (antiplatelet agents and anticoagulants) Clinical Impact: Concomitant use of citalopram and an antiplatelet or anticoagulant may potentiate the risk of bleeding. Intervention: Inform patients of the increased risk of bleeding associated with the concomitant use of citalopram and antiplatelet agents and anticoagulants. For patients taking warfarin, carefully monitor the interna",
+   "truncated": true
+  }
+ },
+ {
+  "id": "tramadol",
+  "generic": "Tramadol",
+  "ar": "ترامادول",
+  "brands": [
+   "Ultram",
+   "Tramal"
+  ],
+  "class": {
+   "en": "Opioid pain reliever",
+   "ar": "مسكّن أفيوني"
+  },
+  "label": {
+   "setId": "16053b28-c759-4914-93e6-2de0afe72445",
+   "labelDate": "20260702",
+   "title": "TRAMADOL HYDROCHLORIDE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Table 2 includes clinically significant drug interactions with tramadol hydrochloride extended-release tablets. Inhibitors of CYP2D6 Clinical Impact: The concomitant use of tramadol hydrochloride extended-release tablets and CYP2D6 inhibitors may result in an increase in the plasma concentration of tramadol and a decrease in the plasma concentration of M1, particularly when an inhibitor is added after a stable dose of tramadol hydrochloride extended-release tablets is achieved. Since M1 is a more potent µ-opioid agonist, decreased M1 exposure could result in decreased therapeutic effects, and may result in signs and symptoms of opioid withdrawal in patients who had developed physical dependence to tramadol. Increased tramadol exposure can result in increased or prolonged therapeutic effects and increased risk for serious adverse events including seizures and serotonin syndrome. After stopping a CYP2D6 inhibitor, as the effects of the inhibitor decline, the tramadol plasma concentration will decrease and the M1 plasma concentration will increase which could increase or prolong therapeutic effects but also increase adverse reactions related to opioid toxicity and may cause potentially fatal respiratory depression. Intervention: If concomitant use of a CYP2D6 inhibitor is necessary, evaluate patients at frequent intervals for adverse reactions including opioid withdrawal, seizures, and serotonin syndrome. If a CYP2D6 inhibitor is discontinued, consider lowering tramadol hydrochloride extended-release tablets dosage until stable drug effects are achieved. Evaluate patients at frequent intervals for adverse events including respiratory depression and sedation. Examples Quinidine, fluoxetine, paroxetine and bupropion Inhibitors of CYP3A4 Clinical Impact: The concomitant use of tramadol hydrochloride extended-release tablets and CYP3A4 inhibitors can increase the plasma concentration of tramadol and may result in a greater amount of metabolism via CYP2D6 and greater levels of M1. Follow patients closely for increased risk of serious adverse events including seizures and serotonin syndrome, and adverse reactions related to opioid toxicity including potentially fatal respiratory depression, particularly when an inhibitor is added after a stable dose of tramadol hydrochloride extended-release tablets is achieved. After stopping a CYP3A4 inhibitor, ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "sumatriptan",
+  "generic": "Sumatriptan",
+  "ar": "سوماتريبتان",
+  "brands": [
+   "Imitrex",
+   "Imigran"
+  ],
+  "class": {
+   "en": "Triptan (migraine)",
+   "ar": "تريبتان (للشقيقة)"
+  },
+  "label": {
+   "setId": "0b9a0ab5-d8bd-4cae-b86c-45740ee1015a",
+   "labelDate": "20260902",
+   "title": "SUMATRIPTAN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS 7.1 Ergot-Containing Drugs Ergot-containing drugs have been reported to cause prolonged vasospastic reactions. Because these effects may be additive, use of ergotamine-containing or ergot-type medications (like dihydroergotamine or methysergide) and sumatriptan tablets within 24 hours of each other is contraindicated. 7.2 Monoamine Oxidase-A Inhibitors MAO‑A inhibitors increase systemic exposure by 7 fold. Therefore, the use of sumatriptan tablets in patients receiving MAO‑A inhibitors is contraindicated. 7.3 Other 5-HT 1 Agonists Because their vasospastic effects may be additive, coadministration of sumatriptan tablets and other 5‑HT 1 agonists (e.g., triptans) within 24 hours of each other is contraindicated. 7.4 Selective Serotonin Reuptake Inhibitors/Serotonin Norepinephrine Reuptake Inhibitors and Serotonin Syndrome Cases of serotonin syndrome have been reported during coadministration of triptans and SSRIs, SNRIs, TCAs, and MAO inhibitors.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "linezolid",
+  "generic": "Linezolid",
+  "ar": "لينيزوليد",
+  "brands": [
+   "Zyvox"
+  ],
+  "class": {
+   "en": "Antibiotic (MAO inhibiting)",
+   "ar": "مضاد حيوي (يثبط إنزيم MAO)"
+  },
+  "label": {
+   "setId": "6e70e63b-bfd5-478d-a8ee-8ba22c9efabd",
+   "labelDate": "20261103",
+   "title": "LINEZOLID",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Monoamine oxidase inhibitors and potential for interaction with adrenergic and serotonergic agents.  7.1 Monoamine Oxidase Inhibitors Linezolid is a reversible, nonselective inhibitor of monoamine oxidase. 7.2 Adrenergic and Serotonergic Agents Linezolid has the potential for interaction with adrenergic and serotonergic agents.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "ondansetron",
+  "generic": "Ondansetron",
+  "ar": "أوندانسيترون",
+  "brands": [
+   "Zofran"
+  ],
+  "class": {
+   "en": "Anti-nausea",
+   "ar": "مضاد للغثيان"
+  },
+  "label": {
+   "setId": "10afd68b-877f-4819-a314-39f2d56d5db9",
+   "labelDate": "20261112",
+   "title": "ONDANSETRON",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS 7.1 Serotonergic Drugs Serotonin syndrome (including altered mental status, autonomic instability, and neuromuscular symptoms) has been described following the concomitant use of 5-HT 3 receptor antagonists and other serotonergic drugs, including SSRIs and SNRIs. Monitor for the emergence of serotonin syndrome. If symptoms occur, discontinue ondansetron and initiate supportive treatment. 7.2 Drugs Affecting Cytochrome P-450 Enzymes Ondansetron does not itself appear to induce or inhibit the cytochrome P-450 drug-metabolizing enzyme system of the liver. Because ondansetron is metabolized by hepatic cytochrome P-450 drug-metabolizing enzymes (CYP3A4, CYP2D6, CYP1A2), inducers or inhibitors of these enzymes may change the clearance and, hence, the half-life of ondansetron. In patients treated with potent inducers of CYP3A4 (i.e., phenytoin, carbamazepine, and rifampin), the clearance of ondansetron was significantly increased and ondansetron blood concentrations were decreased. However, on the basis of available data, no dosage adjustment for ondansetron is recommended for patients on these drugs. 7.3 Tramadol Although no pharmacokinetic drug interaction between ondansetron and tramadol has been observed, data from 2 small trials indicate that when used together, ondansetron may increase patient-controlled administration of tramadol. Monitor patients to ensure adequate pain control when ondansetron is administered with tramadol. 7.4 Chemotherapy Carmustine, etoposide, and cisplatin do not affect the pharmacokinetics of ondansetron. In a crossover trial in 76 pediatric patients, intravenous ondansetron did not increase systemic concentrations of high-dose methotrexate. 7.5 Alfentanil and Atracurium Ondansetron does not alter the respiratory depressant effects produced by alfentanil or the degree of neuromuscular blockade produced by atracurium. Interactions with general or local anesthetics have not been studied.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "omeprazole",
+  "generic": "Omeprazole",
+  "ar": "أوميبرازول",
+  "brands": [
+   "Prilosec",
+   "Losec"
+  ],
+  "class": {
+   "en": "Proton pump inhibitor (stomach acid)",
+   "ar": "مثبط مضخة البروتون (لحموضة المعدة)"
+  },
+  "label": {
+   "setId": "062800b1-790a-41c3-a8be-94143d2c7fb6",
+   "labelDate": "20260801",
+   "title": "OMEPRAZOLE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Tables 3 and 4 include drugs with clinically important drug interactions and interaction with diagnostics when administered concomitantly with omeprazole and instructions for preventing or managing them. Consult the labeling of concomitantly used drugs to obtain further information about interactions with PPIs. Table 3: Clinically Relevant Interactions Affecting Drugs Co-Administered with Omeprazole and Interaction with Diagnostics Antiretrovirals Clinical Impact: The effect of PPIs on antiretroviral drugs is variable. The clinical importance and the mechanisms behind these interactions are not always known. • Decreased exposure of some antiretroviral drugs (e.g., rilpivirine, atazanavir and nelfinavir) when used concomitantly with omeprazole may reduce antiviral effect and promote the development of drug resistance. • Increased exposure of other antiretroviral drugs (e.g., saquinavir) when used concomitantly with omeprazole may increase toxicity. • There are other antiretroviral drugs which do not result in clinically relevant interactions with omeprazole. Intervention: Rilpivirine-containing products: Concomitant use with omeprazole is contraindicated. Atazanavir: Avoid concomitant use with omeprazole. See prescribing information for atazanavir for dosing information. Nelfinavir: Avoid concomitant use with omeprazole. See prescribing information for nelfinavir. Saquinavir: See the prescribing information for saquinavir for monitoring of potential saquinavir-related toxicities. Other antiretrovirals: See prescribing information for specific antiretroviral drugs. Warfarin Clinical Impact: Increased INR and prothrombin time in patients receiving PPIs, including omeprazole, and warfarin concomitantly. Increases in INR and prothrombin time may lead to abnormal bleeding and even death. Intervention: Monitor INR and prothrombin time and adjust the dose of warfarin, if needed, to maintain target INR range. Methotrexate Clinical Impact: Concomitant use of omeprazole with methotrexate (primarily at high dose) may elevate and prolong serum concentrations of methotrexate and/or its metabolite hydroxymethotrexate, possibly leading to methotrexate toxicities. No formal drug interaction studies of high-dose methotrexate with PPIs have been conducted. Intervention: A temporary withdrawal of omeprazole may be considered in some patients receiving high-d",
+   "truncated": true
+  }
+ },
+ {
+  "id": "lisinopril",
+  "generic": "Lisinopril",
+  "ar": "ليزينوبريل",
+  "brands": [
+   "Zestril",
+   "Prinivil"
+  ],
+  "class": {
+   "en": "ACE inhibitor (blood pressure)",
+   "ar": "مثبط الإنزيم المحوّل (لضغط الدم)"
+  },
+  "label": {
+   "setId": "03a497fe-fb09-4b2c-8ee0-2019600192b8",
+   "labelDate": "20261111",
+   "title": "LISINOPRIL",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Diuretics: Excessive drop in blood pressure  NSAIDS: Increased risk of renal impairment and loss of antihypertensive efficacy  Dual inhibition of the renin-angiotensin system: Increased risk of renal impairment, hypotension and hyperkalemia  Lithium: Symptoms of lithium toxicity  Gold: Nitritoid reactions have been reported  Concomitant mTOR inhibitor or neprilysin inhibitor use may increase angioedema risk  7.1 Diuretics Initiation of lisinopril in patients on diuretics may result in excessive reduction of blood pressure. The possibility of hypotensive effects with lisinopril can be minimized by either decreasing or discontinuing the diuretic or increasing the salt intake prior to initiation of treatment with lisinopril. If this is not possible, reduce the starting dose of lisinopril. Lisinopril attenuates potassium loss caused by thiazide-type diuretics. Potassium-sparing diuretics (spironolactone, amiloride, triamterene, and others) can increase the risk of hyperkalemia. Therefore, if concomitant use of such agents is indicated, monitor the patient’s serum potassium frequently. 7.2 Antidiabetics Concomitant administration of lisinopril and antidiabetic medicines (insulins, oral hypoglycemic agents) may cause an increased blood-glucose-lowering effect with risk of hypoglycemia. 7.3 Non-Steroidal Anti-Inflammatory Agents Including Selective Cyclooxygenase-2 Inhibitors (COX-2 Inhibitors) In patients who are elderly, volume-depleted (including those on diuretic therapy), or with compromised renal function, coadministration of NSAIDs, including selective COX-2 inhibitors, with ACE inhibitors, including lisinopril, may result in deterioration of renal function, including possible acute renal failure. These effects are usually reversible. Monitor renal function periodically in patients receiving lisinopril and NSAID therapy. The antihypertensive effect of ACE inhibitors, including lisinopril, may be attenuated by NSAIDs. 7.4 Dual Blockade of the Renin-Angiotensin System (RAS) Dual blockade of the RAS with angiotensin receptor blockers, ACE inhibitors, or aliskiren is associated with increased risks of hypotension, hyperkalemia, and changes in renal function (including acute renal failure) compared to monotherapy. The VA NEPHRON trial enrolled 1448 patients with type 2 diabetes, elevated urinary-albumin-to-creatinine ratio, and decreased estim",
+   "truncated": true
+  }
+ },
+ {
+  "id": "spironolactone",
+  "generic": "Spironolactone",
+  "ar": "سبيرونولاكتون",
+  "brands": [
+   "Aldactone"
+  ],
+  "class": {
+   "en": "Potassium-sparing diuretic",
+   "ar": "مدر بول حافظ للبوتاسيوم"
+  },
+  "label": {
+   "setId": "10a5c989-66e3-494d-bfd8-b2d6df3be411",
+   "labelDate": "20261102",
+   "title": "SPIRONOLACTONE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Agents increasing serum potassium: Concomitant administration can lead to hyperkalemia. Lithium: Increased risk of lithium toxicity. NSAIDs: May reduce the diuretic, natriuretic and antihypertensive effect of spironolactone tablets. Digoxin: Spironolactone tablets can interfere with radioimmunologic assays of digoxin exposure. Cholestyramine: Hyperkalemic metabolic acidosis has been reported with concomitant use. Acetylsalicylic Acid (ASA): ASA may reduce the efficacy of spironolactone tablets. Abiraterone: May increase prostate-specific antigen (PSA) levels. Mitotane: Avoid concomitant use of spironolactone tablets and mitotane. 7.1 Drugs and Supplements Increasing Serum Potassium Concomitant administration of spironolactone tablets with potassium supplementation or drugs that can increase potassium may lead to severe hyperkalemia. In general, discontinue potassium supplementation in heart failure patients who start spironolactone tablets. Check serum potassium levels when ACE inhibitor or ARB therapy is altered in patients receiving spironolactone tablets. Examples of drugs that can increase potassium include: ACE inhibitors angiotensin receptor blockers non-steroidal anti-inflammatory drugs (NSAIDs) heparin and low molecular weight heparin trimethoprim 7.2 Lithium Like other diuretics, spironolactone tablets reduces the renal clearance of lithium, thus increasing the risk of lithium toxicity. Monitor lithium levels periodically when spironolactone tablets are coadministered. 7.3 Nonsteroidal Anti-Inflammatory Drugs (NSAIDs) In some patients, the administration of an NSAID can reduce the diuretic, natriuretic, and antihypertensive effect of diuretics. Therefore, when spironolactone tablets and NSAIDs are used concomitantly, monitor closely to determine if the desired effect of the diuretic is obtained. 7.4 Digoxin Spironolactone and its metabolites interfere with radioimmunoassays for digoxin and increase the apparent exposure to digoxin. It is unknown to what extent, if any, spironolactone may increase actual digoxin exposure. In patients taking concomitant digoxin, use an assay that does not interact with spironolactone. 7.5 Cholestyramine Hyperkalemic metabolic acidosis has been reported in patients given spironolactone tablets concurrently with cholestyramine. 7.6 Acetylsalicylic Acid Acetylsalicylic acid may reduce the efficacy of ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "potassium-chloride",
+  "generic": "Potassium chloride",
+  "ar": "كلوريد البوتاسيوم",
+  "brands": [
+   "Klor-Con",
+   "K-Tab",
+   "Slow-K"
+  ],
+  "class": {
+   "en": "Potassium supplement",
+   "ar": "مكمّل بوتاسيوم"
+  },
+  "label": {
+   "setId": "030b8852-258d-435d-8bf4-8d7d591c1c8a",
+   "labelDate": "20261026",
+   "title": "POTASSIUM CHLORIDE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions Potassium-sparing diuretics, angiotensin-converting enzyme inhibitors (see WARNINGS ).",
+   "truncated": false
+  }
+ },
+ {
+  "id": "hydrochlorothiazide",
+  "generic": "Hydrochlorothiazide",
+  "ar": "هيدروكلوروثيازيد",
+  "brands": [
+   "Microzide",
+   "Esidrex"
+  ],
+  "class": {
+   "en": "Thiazide diuretic",
+   "ar": "مدر بول ثيازيدي"
+  },
+  "label": {
+   "setId": "02a481cb-ad80-41bb-82d3-c237b00ed8d7",
+   "labelDate": "20250515",
+   "title": "HYDROCHLOROTHIAZIDE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Alcohol, barbiturates, or narcotics: potentiation of orthostatic hypotension may occur. Antidiabetic drugs: (oral agents and insulin) dosage adjustment of the antidiabetic drug may be required. Other antihypertensive drugs: additive effect or potentiation. Cholestyramine and colestipol resins: Cholestyramine and colestipol resins bind the hydrochlorothiazide and reduce its absorption from the gastrointestinal tract by up to 85 and 43 percent, respectively. Corticosteroid, ACTH: intensified electrolyte depletion, particularly hypokalemia. Pressor amines (e.g., norepinephrine): possible decreased response to pressor amines but not sufficient to preclude their use. Skeletal muscle relaxants, nondepolarizing (e.g., tubocurarine): possible increased responsiveness to the muscle relaxant. Lithium: generally should not be given with diuretics. Diuretic agents reduce the renal clearance of lithium and greatly increase the risk of lithium toxicity. Refer to the package insert for lithium preparations before use of such preparations with hydrochlorothiazide capsules. Non-steroidal anti-inflammatory drugs: In some patients, the administration of a non-steroidal anti-inflammatory agent can reduce the diuretic, natriuretic, and antihypertensive effects of loop, potassium-sparing and thiazide diuretics. When hydrochlorothiazide capsules and non-steroidal anti-inflammatory agents are used concomitantly, the patients should be observed closely to determine if the desired effect of the diuretic is obtained. Drug/Laboratory Test Interactions: Thiazides should be discontinued before carrying out tests for parathyroid function (see PRECAUTIONS, General ).",
+   "truncated": false
+  }
+ },
+ {
+  "id": "lithium",
+  "generic": "Lithium carbonate",
+  "ar": "كربونات الليثيوم",
+  "brands": [
+   "Lithobid",
+   "Priadel"
+  ],
+  "class": {
+   "en": "Mood stabilizer",
+   "ar": "مثبت مزاج"
+  },
+  "label": {
+   "setId": "039f188c-413a-6e64-e063-6294a90a2972",
+   "labelDate": "20261016",
+   "title": "LITHIUM CARBONATE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions Diuretic-, ACE-, and ARB-induced sodium loss may increase serum lithium concentrations. Start with lower doses of lithium or reduce dosage, while frequently monitoring serum lithium concentrations and signs of lithium toxicity. See WARNINGS for additional caution information. Concomitant administration of lithium with serotonergic drugs can precipitate serotonin syndrome. Monitor patients for signs and symptoms of serotonin syndrome, particularly during lithium initiation. If serotonin syndrome occurs, consider discontinuation of lithium and/or concomitant serotonergic drugs. Examples of serotonergic drugs include selective serotonin reuptake inhibitors (SSRI), serotonin and norepinephrine reuptake inhibitors (SNRI), and monoamine oxidase inhibitors (MAOI). Concomitant administration of methyldopa, phenytoin, or carbamazepine with lithium may increase the risk of adverse reactions with these drugs. The following drugs can lower serum lithium concentrations by increasing urinary lithium excretion: acetazolamide, urea, xanthine preparations, and alkalinizing agents such as sodium bicarbonate. Concomitant extended use of iodide preparations, especially potassium iodide, with lithium may produce hypothyroidism. Concurrent use of calcium channel blocking agents with lithium may increase the risk of neurotoxicity in the form of ataxia, tremors, nausea, vomiting, diarrhea and/or tinnitus. Concurrent use of metronidazole with lithium may provoke lithium toxicity due to reduced renal clearance. Patients receiving such combined therapy should be monitored closely. Concurrent use of fluoxetine with lithium has resulted in both increased and decreased serum lithium concentrations. Patients receiving such combined therapy should be monitored closely. Nonsteroidal Anti-Inflammatory Drugs (NSAIDS): Lithium levels should be closely monitored when patients initiate or discontinue NSAID use. In some cases, lithium toxicity has resulted from interactions between an NSAID and lithium. Indomethacin and piroxicam have been reported to increase significantly steady-state plasma lithium concentrations. There is also evidence that other nonsteroidal anti-inflammatory agents, including the selective cyclooxygenase-2 (COX-2) inhibitors, have the same effect. In a study conducted in healthy subjects, mean steady-state lithium plasma levels increased approximately 17% ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "sildenafil",
+  "generic": "Sildenafil",
+  "ar": "سيلدينافيل",
+  "brands": [
+   "Viagra",
+   "Revatio"
+  ],
+  "class": {
+   "en": "PDE5 inhibitor",
+   "ar": "مثبط PDE5"
+  },
+  "label": {
+   "setId": "155c7549-b7d6-0c06-e063-6294a90ac65c",
+   "labelDate": "20250317",
+   "title": "SILDENAFIL",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Sildenafil citrate can potentiate the hypotensive effects of nitrates, alpha blockers, and anti-hypertensives  With concomitant use of alpha blockers, initiate sildenafil citrate at 25 mg dose  CYP3A4 inhibitors (e.g., ritonavir, ketoconazole, itraconazole, erythromycin): Increase sildenafil citrate exposure  Ritonavir: Do not exceed a maximum single dose of 25 mg in a 48 hour period  Erythromycin or strong CYP3A4 inhibitors (e.g., ketoconazole, itraconazole, saquinavir): Consider a starting dose of 25 mg  7.1 Nitrates Administration of sildenafil tablets with nitric oxide donors such as organic nitrates or organic nitrites in any form is contraindicated. Consistent with its known effects on the nitric oxide/cGMP pathway, sildenafil citrate was shown to potentiate the hypotensive effects of nitrates. 7.2 Alpha-blockers Use caution when co-administering alpha-blockers with sildenafil tablets because of potential additive blood pressure-lowering effects. When sildenafil tablets are co-administered with an alpha-blocker, patients should be stable on alpha-blocker therapy prior to initiating sildenafil tablets treatment and sildenafil tablets should be initiated at the lowest dose. 7.3 Amlodipine When sildenafil tablets 100 mg were co-administered with amlodipine (5 mg or 10 mg) to hypertensive patients, the mean additional reduction on supine blood pressure was 8 mmHg systolic and 7 mmHg diastolic. 7.4 Ritonavir and other CYP3A4 Inhibitors Co-administration of ritonavir, a strong CYP3A4 inhibitor, greatly increased the systemic exposure of sildenafil (11-fold increase in AUC). It is therefore recommended not to exceed a maximum single dose of 25 mg of sildenafil citrate in a 48 hour period. Co-administration of erythromycin, a moderate CYP3A4 inhibitor, resulted in a 160% and 182% increases in sildenafil C max and AUC, respectively. Co-administration of saquinavir, a strong CYP3A4 inhibitor, resulted in 140% and 210% increases in sildenafil C max and AUC, respectively. Stronger CYP3A4 inhibitors such as ketoconazole or itraconazole could be expected to have greater effects than seen with saquinavir. A starting dose of 25 mg of sildenafil tablets should be considered in patients taking erythromycin or strong CYP3A4 inhibitors (such as saquinavir, ketoconazole, itraconazole). 7.5 Alcohol In a drug-drug interaction study sildenafil 50 mg given ",
+   "truncated": true
+  }
+ },
+ {
+  "id": "isosorbide-mononitrate",
+  "generic": "Isosorbide mononitrate",
+  "ar": "إيزوسوربيد أحادي النترات",
+  "brands": [
+   "Imdur",
+   "Monoket"
+  ],
+  "class": {
+   "en": "Nitrate (angina)",
+   "ar": "نترات (للذبحة الصدرية)"
+  },
+  "label": {
+   "setId": "21bd9824-537d-4bcd-8093-1270df52c29c",
+   "labelDate": "20261026",
+   "title": "ISOSORBIDE MONONITRATE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions The vasodilating effects of isosorbide mononitrate may be additive with those of other vasodilators. Alcohol, in particular, has been found to exhibit additive effects of this variety. Marked symptomatic orthostatic hypotension has been reported when calcium channel blockers and organic nitrates were used in combination. Dose adjustments of either class of agents may be necessary.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "ciprofloxacin",
+  "generic": "Ciprofloxacin",
+  "ar": "سيبروفلوكساسين",
+  "brands": [
+   "Cipro",
+   "Ciproxin"
+  ],
+  "class": {
+   "en": "Fluoroquinolone antibiotic",
+   "ar": "مضاد حيوي فلوروكينولون"
+  },
+  "label": {
+   "setId": "18414c5a-8153-44f7-b27a-90c290af0a23",
+   "labelDate": "20260327",
+   "title": "CIPROFLOXACIN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Ciprofloxacin is an inhibitor of human cytochrome P450 1A2 (CYP1A2) mediated metabolism. Co-administration of ciprofloxacin with other drugs primarily metabolized by CYP1A2 results in increased plasma concentrations of these drugs and could lead to clinically significant adverse events of the co-administered drug. Table 8: Drugs That are Affected by and Affecting Ciprofloxacin Drugs That are Affected by Ciprofloxacin Drug(s) Recommendation Comments Tizanidine Contraindicated Concomitant administration of tizanidine and ciprofloxacin is contraindicated due to the potentiation of hypotensive and sedative effects of tizanidine  Theophylline Avoid Use (Plasma Exposure Likely to be Increased and Prolonged) Concurrent administration of ciprofloxacin with theophylline may result in increased risk of a patient developing central nervous system (CNS) or other adverse reactions. If concomitant use cannot be avoided, monitor serum levels of theophylline and adjust dosage as appropriate. Drugs Known to Prolong QT Interval Avoid Use Ciprofloxacin may further prolong the QT interval in patients receiving drugs known to prolong the QT interval (for example, class IA or III antiarrhythmics, tricyclic antidepressants, macrolides, antipsychotics). Oral antidiabetic drugs Use with caution Glucose-lowering effect potentiated Hypoglycemia sometimes severe has been reported when ciprofloxacin and oral antidiabetic agents, mainly sulfonylureas (for example, glyburide, glimepiride), were co-administered, presumably by intensifying the action of the oral antidiabetic agent. Fatalities have been reported. Monitor blood glucose when ciprofloxacin is co-administered with oral antidiabetic drugs. Phenytoin Use with caution Altered serum levels of phenytoin (increased and decreased) To avoid the loss of seizure control associated with decreased phenytoin levels and to prevent phenytoin overdose-related adverse reactions upon ciprofloxacin discontinuation in patients receiving both agents, monitor phenytoin therapy, including phenytoin serum concentration during and shortly after co-administration of ciprofloxacin with phenytoin. Cyclosporine Use with caution (transient elevations in serum creatinine) Monitor renal function (in particular serum creatinine) when ciprofloxacin is co-administered with cyclosporine. Anti-coagulant drugs Use with caution (Increase in antico",
+   "truncated": true
+  }
+ },
+ {
+  "id": "calcium-carbonate",
+  "generic": "Calcium carbonate",
+  "ar": "كربونات الكالسيوم",
+  "brands": [
+   "Tums",
+   "Caltrate"
+  ],
+  "class": {
+   "en": "Antacid / calcium supplement",
+   "ar": "مضاد حموضة / مكمّل كالسيوم"
+  },
+  "label": {
+   "setId": "0235e083-5f3d-4bae-b14a-b12db623180c",
+   "labelDate": "20260331",
+   "title": "CALCIUM CARBONATE",
+   "productType": "HUMAN OTC DRUG",
+   "section": "Ask a doctor or pharmacist before use",
+   "text": "Ask a doctor or pharmacist before use if the child is presently taking a prescription drug. Antacids may interact with certain prescription drugs.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "levothyroxine",
+  "generic": "Levothyroxine",
+  "ar": "ليفوثيروكسين",
+  "brands": [
+   "Synthroid",
+   "Euthyrox",
+   "Levoxyl"
+  ],
+  "class": {
+   "en": "Thyroid hormone",
+   "ar": "هرمون الغدة الدرقية"
+  },
+  "label": {
+   "setId": "01d2c8c9-db54-4002-8f79-4ec396531024",
+   "labelDate": "20260918",
+   "title": "LEVOTHYROXINE SODIUM",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS See full prescribing information for drugs that affect thyroid hormone pharmacokinetics and metabolism (e.g., absorption, synthesis, secretion, catabolism, protein binding, and target tissue response) and may alter the therapeutic response to levothyroxine sodium.  7.1 Drugs Known to Affect Thyroid Hormone Pharmacokinetics Many drugs can exert effects on thyroid hormone pharmacokinetics and metabolism (e.g., absorption, synthesis, secretion, catabolism, protein binding, and target tissue response) and may alter the therapeutic response to levothyroxine sodium (Tables 5 to 8). Table 5. Drugs That May Decrease T4 Absorption (Hypothyroidism) Potential impact: Concurrent use may reduce the efficacy of levothyroxine sodium by binding and delaying or preventing absorption, potentially resulting in hypothyroidism. Drug or Drug Class Effect Phosphate Binders (e.g., calcium carbonate, ferrous sulfate, sevelamer, lanthanum) Phosphate binders may bind to levothyroxine. Administer levothyroxine sodium tablets at least 4 hours apart from these agents. Orlistat Monitor patients treated concomitantly with orlistat and levothyroxine sodium for changes in thyroid function. Bile Acid Sequestrants (e.g., colesevelam, cholestyramine, colestipol) Ion Exchange Resins (e.g., Kayexalate) Bile acid sequestrants and ion exchange resins are known to decrease levothyroxine absorption. Administer levothyroxine sodium tablets at least 4 hours prior to these drugs or monitor TSH levels. Proton Pump Inhibitors Sucralfate Antacids (e.g., aluminum & magnesium hydroxides, simethicone) Gastric acidity is an essential requirement for adequate absorption of levothyroxine. Sucralfate, antacids and proton pump inhibitors may cause hypochlorhydria, affect intragastric pH, and reduce levothyroxine absorption. Monitor patients appropriately. Table 6. Drugs That May Alter T4 and Triiodothyronine (T3) Serum Transport Without Affecting Free Thyroxine (FT4) Concentration (Euthyroidism) Drug or Drug Class Effect Clofibrate Estrogen-containing oral contraceptives Estrogens (oral) Heroin / Methadone 5-Fluorouracil Mitotane Tamoxifen These drugs may increase serum thyroxine-binding globulin (TBG) concentration. Androgens / Anabolic Steroids Asparaginase Glucocorticoids Slow-Release Nicotinic Acid These drugs may decrease serum TBG concentration. Potential impact (below): Administration of",
+   "truncated": true
+  }
+ },
+ {
+  "id": "methotrexate",
+  "generic": "Methotrexate",
+  "ar": "ميثوتريكسات",
+  "brands": [
+   "Trexall",
+   "Otrexup"
+  ],
+  "class": {
+   "en": "Antimetabolite / immune modulator",
+   "ar": "مضاد استقلاب / معدّل للمناعة"
+  },
+  "label": {
+   "setId": "0e30eaef-5a09-4104-8a11-c32933eadeab",
+   "labelDate": "20261029",
+   "title": "METHOTREXATE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Refer to full prescribing information for drug interactions with Methotrexate Injection.  7.1 Effects of Other Drugs on Methotrexate Drugs that Increase Methotrexate Exposure Coadministration of methotrexate with the following products may increase methotrexate plasma concentrations, which may increase the risk of methotrexate severe adverse reactions. Increased organ specific adverse reactions may also occur when methotrexate is coadministered with hepatotoxic or nephrotoxic products. If coadministration cannot be avoided, monitor closely for methotrexate adverse reactions when coadministered with: • Penicillin or sulfonamide antibiotics • Highly protein bound drugs (e.g., oral anticoagulants, phenytoin, salicylates, sulfonamides, sulfonylureas, and tetracyclines) • Proton pump inhibitors • Probenecid • Antifolate drugs (e.g., dapsone, pemetrexed, pyrimethamine and sulfonamides) • Aspirin and other nonsteroidal anti-inflammatory drugs Unexpectedly severe and fatal gastrointestinal toxicity can occur with concomitant administration of methotrexate (primarily at high-dose) and nonsteroidal anti-inflammatory drugs (NSAIDs). • Mercaptopurine • Hepatotoxic products • Weak acids (e.g., salicylates) • Nephrotoxic products • Hematotoxic agents • Imatinib • Dasatinib Nitrous Oxide Coadministration of methotrexate with nitrous oxide anesthesia potentiates the effect of methotrexate on folate-dependent metabolic pathways, which may increase the risk of severe methotrexate adverse reactions. Avoid nitrous oxide anesthesia in patients receiving methotrexate. Consider alternative therapies in patients who have received prior nitrous oxide anesthesia. Folic Acid Coadministration of methotrexate with folic acid or its derivatives decreases the clinical effectiveness of methotrexate in patients with neoplastic diseases. Methotrexate competes with reduced folates for active transport across cell membranes. Instruct patients to take folic or folinic acid only as directed by their healthcare provider. 7.2 Effects of Methotrexate on Other Drugs Theophylline Coadministration of methotrexate with theophylline increases theophylline plasma concentrations which may increase the risk of theophylline adverse reactions. Monitor theophylline levels and adjust the theophylline dosage in accordance with approved product labeling.",
+   "truncated": false
+  }
+ },
+ {
+  "id": "sulfamethoxazole-trimethoprim",
+  "generic": "Sulfamethoxazole / trimethoprim",
+  "ar": "سلفاميثوكسازول / تريميثوبريم",
+  "brands": [
+   "Bactrim",
+   "Septrin",
+   "Septra"
+  ],
+  "class": {
+   "en": "Sulfonamide antibiotic",
+   "ar": "مضاد حيوي سلفوناميد"
+  },
+  "label": {
+   "setId": "08500fcb-dbec-4ac2-91c3-189d27907ec0",
+   "labelDate": "20260717",
+   "title": "SULFAMETHOXAZOLE AND TRIMETHOPRIM",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions Potential for Sulfamethoxazole and Trimethoprim to Affect Other Drugs Trimethoprim is an inhibitor of CYP2C8 as well as OCT2 transporter. Sulfamethoxazole is an inhibitor of CYP2C9. Avoid coadministration of sulfamethoxazole and trimethoprim with drugs that are substrates of CYP2C8 and 2C9 or OCT2. Table 1: Drug Interactions with Sulfamethoxazole and Trimethoprim Drug(s) Recommendation Comments Diuretics Avoid concurrent use In elderly patients concurrently receiving certain diuretics, primarily thiazides, an increased incidence of thrombocytopenia with purpura has been reported. Warfarin Monitor prothrombin time and INR It has been reported that sulfamethoxazole and trimethoprim may prolong the prothrombin time in patients who are receiving the anticoagulant warfarin (a CYP2C9 substrate). This interaction should be kept in mind when sulfamethoxazole and trimethoprim is given to patients already on anticoagulant therapy, and the coagulation time should be reassessed. Phenytoin Monitor serum phenytoin levels Sulfamethoxazole and trimethoprim may inhibit the hepatic metabolism of phenytoin (a CYP2C9 substrate). Sulfamethoxazole and trimethoprim, given at a common clinical dosage, increased the phenytoin half-life by 39% and decreased the phenytoin metabolic clearance rate by 27%. When administering these drugs concurrently, one should be alert for possible excessive phenytoin effect. Methotrexate Avoid concurrent use Sulfonamides can also displace methotrexate from plasma protein binding sites and can compete with the renal transport of methotrexate, thus increasing free methotrexate concentrations. Cyclosporine Avoid concurrent use There have been reports of marked but reversible nephrotoxicity with coadministration of sulfamethoxazole and trimethoprim and cyclosporine in renal transplant recipients. Digoxin Monitor serum digoxin levels Increased digoxin blood levels can occur with concomitant sulfamethoxazole and trimethoprim therapy, especially in elderly patients. Indomethacin Avoid concurrent use Increased sulfamethoxazole blood levels may occur in patients who are also receiving indomethacin. Pyrimethamine Avoid concurrent use Occasional reports suggest that patients receiving pyrimethamine as malaria prophylaxis in doses exceeding 25 mg weekly may develop megaloblastic anemia if sulfamethoxazole and trimethoprim is prescribed. Tricycli",
+   "truncated": true
+  }
+ },
+ {
+  "id": "carbamazepine",
+  "generic": "Carbamazepine",
+  "ar": "كاربامازيبين",
+  "brands": [
+   "Tegretol"
+  ],
+  "class": {
+   "en": "Anticonvulsant",
+   "ar": "مضاد اختلاج"
+  },
+  "label": {
+   "setId": "10c9795e-358c-4f6a-b7bc-cccc179617c0",
+   "labelDate": "20260923",
+   "title": "CARBAMAZEPINE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions There has been a report of a patient who passed an orange rubbery precipitate in his stool the day after ingesting carbamazepine suspension immediately followed by Thorazine ® * solution. Subsequent testing has shown that mixing carbamazepine suspension and chlorpromazine solution (both generic and brand name) as well as carbamazepine suspension and liquid Mellaril ®, resulted in the occurrence of this precipitate. Because the extent to which this occurs with other liquid medications is not known, carbamazepine suspension should not be administered simultaneously with other liquid medicinal agents or diluents (see DOSAGE AND ADMINISTRATION ). Clinically meaningful drug interactions have occurred with concomitant medications and include (but are not limited to) the following: Agents That May Affect Carbamazepine Plasma Levels When carbamazepine is given with drugs that can increase or decrease carbamazepine levels, close monitoring of carbamazepine levels is indicated and dosage adjustment may be required. Agents That Increase Carbamazepine Levels CYP3A4 inhibitors inhibit carbamazepine metabolism and can thus increase plasma carbamazepine levels. Drugs that have been shown, or would be expected, to increase plasma carbamazepine levels include aprepitant, cimetidine, ciprofloxacin, danazol, diltiazem, macrolides (e.g. erythromycin, clarithromycin), fluoxetine, fluvoxamine, trazodone, omeprazole, oxybutynin, isoniazid, niacinamide (nicotinamide), azoles (e.g., ketoconazole, itraconazole, fluconazole, voriconazole), acetazolamide, verapamil, ticlopidine, grapefruit juice, and protease inhibitors. Human microsomal epoxide hydrolase has been identified as the enzyme responsible for the formation of the 10,11-transdiol derivative from carbamazepine-10,11 epoxide. Coadministration of inhibitors of human microsomal epoxide hydrolase may result in increased carbamazepine-10,11 epoxide plasma concentrations. Accordingly, the dosage of carbamazepine should be adjusted and/or the plasma levels monitored when used concomitantly with loxapine, quetiapine, valproic acid, or brivaracetam. Agents That Decrease Carbamazepine Levels CYP3A4 inducers can increase the rate of carbamazepine metabolism. Drugs that have been shown, or that would be expected, to decrease plasma carbamazepine levels include cisplatin, doxorubicin HCl, felbamate, fosphenytoin, rifampi",
+   "truncated": true
+  }
+ },
+ {
+  "id": "rifampin",
+  "generic": "Rifampin (rifampicin)",
+  "ar": "ريفامبين (ريفامبيسين)",
+  "brands": [
+   "Rifadin",
+   "Rimactane"
+  ],
+  "class": {
+   "en": "Antibiotic (tuberculosis)",
+   "ar": "مضاد حيوي (للسل)"
+  },
+  "label": {
+   "setId": "8be91604-d7cd-4f2b-997d-e3364e4092e5",
+   "labelDate": "20260505",
+   "title": "RIFAMPIN",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions Pharmacodynamic Interactions Healthy subjects who received rifampin 600 mg once daily concomitantly with saquinavir 1000 mg/ritonavir 100 mg twice daily (ritonavir-boosted saquinavir) developed severe hepatocellular toxicity. Therefore, concomitant use of these medications is contraindicated. (See CONTRAINDICATIONS.) When rifampin is given concomitantly with other hepatotoxic medications such as halothane or isoniazid, the potential for hepatotoxicity is increased. The concomitant use of rifampin and halothane should be avoided. Patients receiving both rifampin and isoniazid should be monitored closely for hepatotoxicity. Effect of Rifampin on Other Drugs Induction of Drug Metabolizing Enzymes and Transporters Drug metabolizing enzymes and transporters affected by rifampin include cytochromes P450 (CYP) 1A2, 2B6, 2C8, 2C9, 2C19, and 3A4, UDP-glucuronyltransferases (UGT), sulfotransferases, carboxylesterases, and transporters including P-glycoprotein (P-gp) and multidrug resistance-associated protein 2 (MRP2). Most drugs are substrates for one or more of these enzyme or transporter pathways and these pathways may be induced by rifampin simultaneously. Therefore, rifampin may increase the metabolism and decrease the activity of certain coadministered drugs or increase the activity of a coadministered pro-drug (where metabolic activation is required), and has the potential to perpetuate clinically important drug-drug interactions against many drugs and across many drug classes (Table 1). Table 1 summarizes the effect of rifampin on other drugs or drug classes. Adjust dosages of concomitant drugs based on approved drug labeling and if applicable, therapeutic drug monitoring, unless otherwise specified. Table 1: Drug Interactions with Rifampin that Affect Concomitant Drug Concentrations Administered with rifampin 600 mg daily, unless otherwise specified AUC = area under the time-concentration curve Drug or Drug Class and Prevention or Management Clinical Effect Antiretrovirals Prevention or Management: Concomitant use is contraindicated (see CONTRAINDICATIONS ) Atazanavir Decrease AUC by 72% Darunavir Rifampin dosage used concomitantly with the drug(s) is not specified in the proposed package insert. Substantial decrease in exposure, which may result in loss of therapeutic effect and development of resistance. Tipranavir Fosamprenavir Administer",
+   "truncated": true
+  }
+ },
+ {
+  "id": "ethinyl-estradiol",
+  "generic": "Ethinyl estradiol / levonorgestrel",
+  "ar": "إيثينيل إستراديول / ليفونورجيستريل",
+  "brands": [
+   "Microgynon",
+   "Seasonique",
+   "Levora"
+  ],
+  "class": {
+   "en": "Combined oral contraceptive",
+   "ar": "حبوب منع حمل مركّبة"
+  },
+  "label": {
+   "setId": "3d87d9a4-860a-4ea7-a993-0f4adf1789da",
+   "labelDate": "20260130",
+   "title": "LEVONORGESTREL AND ETHINYL ESTRADIOL",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS The sections below provide information on substances for which data on drug interactions with COCs are available. There is little information available about the clinical effect of most drug interactions that may affect COCs. However, based on the known pharmacokinetic effects of these drugs, clinical strategies to minimize any potential adverse effect on contraceptive effectiveness or safety are suggested. Consult the approved product labeling of all concurrently used drugs to obtain further information about interactions with COCs or the potential for metabolic enzyme or transporter system alterations. No drug-drug interaction studies were conducted with levonorgestrel and ethinyl estradiol. Enzyme inducers (e.g. CYP3A4): May decrease the effectiveness of levonorgestrel and ethinyl estradiol or increase breakthrough bleeding. Counsel patients to use a back-up or alternative method of contraception when enzyme inducers are used with levonorgestrel and ethinyl estradiol.  7.1 Effects of Other Drugs on Combined Oral Contraceptives Substances decreasing the plasma concentrations of COCs and potentially diminishing the efficacy of COCs: Table 5 includes substances that demonstrated an important drug interaction with levonorgestrel and ethinyl estradiol tablets. Table 5: Significant Drug Interactions Involving Substances That Affect COCs Metabolic Enzyme Inducers Clinical effect • Concomitant use of COCs with metabolic enzyme inducers may decrease the plasma concentrations of the estrogen and/or progestin component of COCs. • Decreased exposure of the estrogen and/or progestin component of COCs may potentially diminish the effectiveness of COCs and may lead to contraceptive failure or an increase in breakthrough bleeding. Prevention or management • Counsel females to use an alternative method of contraception or a backup method when enzyme inducers are used with COCs. • Continue backup contraception for 28 days after discontinuing the enzyme inducer to maintain contraceptive reliability. Examples Aprepitant, barbiturates, bosentan, carbamazepine, efavirenz, felbamate, griseofulvin, oxcarbazepine, phenytoin, rifampin, rifabutin, rufinamide, topiramate, products containing St. John’s wort a, and certain protease inhibitors (see separate section on protease inhibitors below). Colesevelam Clinical effect • Concomitant use of COCs with colesevelam",
+   "truncated": true
+  }
+ },
+ {
+  "id": "theophylline",
+  "generic": "Theophylline",
+  "ar": "ثيوفيلين",
+  "brands": [
+   "Theo-24",
+   "Uniphyl"
+  ],
+  "class": {
+   "en": "Bronchodilator",
+   "ar": "موسّع قصبات"
+  },
+  "label": {
+   "setId": "5e64036a-ee3e-42e7-9e59-881f88a4e298",
+   "labelDate": "20260729",
+   "title": "THEOPHYLLINE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "Drug Interactions: Drug-Drug Interactions: Theophylline interacts with a wide variety of drugs. The interaction may be pharmacodynamic, i.e., alterations in the therapeutic response to theophylline or another drug or occurrence of adverse effects without a change in serum theophylline concentration. More frequently, however, the interaction is pharmacokinetic, i.e., the rate of theophylline clearance is altered by another drug resulting in increased or decreased serum theophylline concentrations. Theophylline only rarely alters the pharmacokinetics of other drugs. The drugs listed in Table II have the potential to produce clinically significant pharmacodynamic or pharmacokinetic interactions with theophylline. The information in the \"Effect\" column of Table II assumes that the interacting drug is being added to a steady-state theophylline regimen. If theophylline is being initiated in a patient who is already taking a drug that inhibits theophylline clearance (e.g., cimetidine, erythromycin), the dose of theophylline required to achieve a therapeutic serum theophylline concentration will be smaller. Conversely, if theophylline is being initiated in a patient who is already taking a drug that enhances theophylline clearance (e.g., rifampin), the dose of theophylline required to achieve a therapeutic serum theophylline concentration will be larger. Discontinuation of a concomitant drug that increases theophylline clearance will result in accumulation of theophylline to potentially toxic levels, unless the theophylline dose is appropriately reduced. Discontinuation of a concomitant drug that inhibits theophylline clearance will result in decreased serum theophylline concentrations, unless the theophylline dose is appropriately increased. The drugs listed in Table III have either been documented not to interact with theophylline or do not produce a clinically significant interaction (i.e., <15% change in theophylline clearance). The listing of drugs in Tables II and III are current as of February 9, 1995. New interactions are continuously being reported for theophylline, especially with new chemical entities. The healthcare professional should not assume that a drug does not interact with theophylline if it is not listed in Table II. Before addition of a newly available drug in a patient receiving theophylline, the package insert of the new drug and/or the medic",
+   "truncated": true
+  }
+ },
+ {
+  "id": "metformin",
+  "generic": "Metformin",
+  "ar": "ميتفورمين",
+  "brands": [
+   "Glucophage"
+  ],
+  "class": {
+   "en": "Diabetes medicine (biguanide)",
+   "ar": "دواء سكري (بيغوانيد)"
+  },
+  "label": {
+   "setId": "0230a3c3-34cf-478b-88c3-4d96e5300018",
+   "labelDate": "20261109",
+   "title": "METFORMIN HYDROCHLORIDE",
+   "productType": "HUMAN PRESCRIPTION DRUG",
+   "section": "Drug interactions",
+   "text": "7 DRUG INTERACTIONS Table 3 presents clinically significant drug interactions with metformin hydrochloride. Table 3: Clinically Significant Drug Interactions with Metformin Hydrochloride Carbonic Anhydrase Inhibitors Clinical Impact: Carbonic anhydrase inhibitors frequently cause a decrease in serum bicarbonate and induce non-anion gap, hyperchloremic metabolic acidosis. Concomitant use of these drugs with metformin hydrochloride may increase the risk for lactic acidosis. Intervention: Consider more frequent monitoring of these patients. Examples: Topiramate, zonisamide, acetazolamide or dichlorphenamide. Drugs that Reduce Metformin Hydrochloride Clearance Clinical Impact: Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT2] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis. Intervention: Consider the benefits and risks of concomitant use with metformin hydrochloride. Examples: Ranolazine, vandetanib, dolutegravir, and cimetidine. Alcohol Clinical Impact: Alcohol is known to potentiate the effect of metformin on lactate metabolism. Intervention: Warn patients against excessive alcohol intake while receiving metformin hydrochloride. Insulin Secretagogues or Insulin Clinical Impact: Co-administration of metformin hydrochloride with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia. Intervention: Patients receiving an insulin secretagogue or insulin may require lower doses of the insulin secretagogue or insulin. Drugs Affecting Glycemic Control Clinical Impact: Certain drugs tend to produce hyperglycemia and may lead to loss of glycemic control. Intervention: When such drugs are administered to a patient receiving metformin hydrochloride, observe the patient closely for loss of blood glucose control. When such drugs are withdrawn from a patient receiving metformin hydrochloride, observe the patient closely for hypoglycemia. Examples: Thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blockers, and isoniazid. Carbonic anhydrase inhibitors may increase risk of lactic acidosis. Consider ",
+   "truncated": true
+  }
+ }
+]

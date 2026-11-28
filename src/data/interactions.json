@@ -1,0 +1,1162 @@
+{
+ "meta": {
+  "openfda_last_updated": "2026-11-27",
+  "retrieved": "2026-11-28",
+  "source": "openFDA drug labels (api.fda.gov)"
+ },
+ "interactions": [
+  {
+   "id": "warfarin__aspirin",
+   "a": "warfarin",
+   "b": "aspirin",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both reduce the blood's ability to clot in different ways (additive effect).",
+    "ar": "كلاهما يقلّل قدرة الدم على التجلط بطريقتين مختلفتين (تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Higher risk of bleeding, including bleeding in the stomach.",
+    "ar": "خطر أعلى للنزيف، ومنه نزيف المعدة."
+   },
+   "quote": {
+    "text": "… desirudin, heparin, lepirudin Antiplatelet Agents aspirin, cilostazol, clopidogrel, dipyridamole, prasugrel, ticlopidine Nonsteroidal Anti-Inflammatory Agents celecoxib, diclofenac, diflunisal, fenoprofen, ibuprofen, indomethacin, ketoprofen, ketorolac, mefenamic acid, naproxen, oxaprozin, piroxicam, sulindac Serotonin …",
+    "fromDrug": "warfarin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "aspirin",
+    "setId": "2fb8b8d5-f643-4069-8e47-5eae31a8fbc8",
+    "labelDate": "20260629"
+   }
+  },
+  {
+   "id": "warfarin__ibuprofen",
+   "a": "warfarin",
+   "b": "ibuprofen",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "NSAIDs affect platelets and can irritate the stomach lining while warfarin slows clotting (additive effect).",
+    "ar": "مضادات الالتهاب تؤثر على الصفيحات وقد تهيّج بطانة المعدة بينما يبطّئ الوارفارين التجلط (تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Higher risk of bleeding, especially from the stomach or gut.",
+    "ar": "خطر أعلى للنزيف، خاصة من المعدة أو الأمعاء."
+   },
+   "quote": {
+    "text": "The effects of warfarin and NSAIDs on GI bleeding are synergistic, such that the users of both drugs together have a risk of serious GI bleeding higher than users of either drug alone.",
+    "fromDrug": "ibuprofen",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "warfarin",
+    "setId": "0cb73c19-a7cb-4ad9-9aa5-c24afb80d6d8",
+    "labelDate": "20260720"
+   }
+  },
+  {
+   "id": "warfarin__fluconazole",
+   "a": "warfarin",
+   "b": "fluconazole",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Fluconazole blocks the liver enzyme that breaks down warfarin (CYP2C9 inhibition).",
+    "ar": "يثبّط الفلوكونازول إنزيم الكبد الذي يفكّك الوارفارين (تثبيط CYP2C9)."
+   },
+   "effect": {
+    "en": "Warfarin can build up, raising INR and bleeding risk.",
+    "ar": "قد يتراكم الوارفارين فيرتفع INR ويزيد خطر النزيف."
+   },
+   "quote": {
+    "text": "In post-marketing experience, as with other azole antifungals, bleeding events (bruising, epistaxis, gastrointestinal bleeding, hematuria, and melena) have been reported in association with increases in prothrombin time in patients receiving fluconazole concurrently with warfarin.",
+    "fromDrug": "fluconazole",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "warfarin",
+    "setId": "126406ae-1fdc-df20-e063-6294a90a2718",
+    "labelDate": "20261112"
+   }
+  },
+  {
+   "id": "warfarin__amiodarone",
+   "a": "warfarin",
+   "b": "amiodarone",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Amiodarone slows the breakdown of warfarin in the liver (CYP2C9 and CYP3A4 inhibition).",
+    "ar": "يبطّئ الأميودارون تفكيك الوارفارين في الكبد (تثبيط CYP2C9 وCYP3A4)."
+   },
+   "effect": {
+    "en": "Warfarin effect can rise over weeks, increasing bleeding risk.",
+    "ar": "قد يزداد تأثير الوارفارين على مدى أسابيع فيرتفع خطر النزيف."
+   },
+   "quote": {
+    "text": "Anticoagulants Potentiation of warfarin -type (CYP2C9 and CYP3A substrate) anticoagulant response is almost always seen in patients receiving amiodarone and can result in serious or fatal bleeding.",
+    "fromDrug": "amiodarone",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "warfarin",
+    "setId": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "warfarin__sulfamethoxazole-trimethoprim",
+   "a": "warfarin",
+   "b": "sulfamethoxazole-trimethoprim",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Sulfamethoxazole slows warfarin breakdown (CYP2C9 inhibition) and displaces it from blood proteins.",
+    "ar": "يبطّئ السلفاميثوكسازول تفكيك الوارفارين (تثبيط CYP2C9) ويزيحه عن بروتينات الدم."
+   },
+   "effect": {
+    "en": "INR can rise quickly, increasing bleeding risk.",
+    "ar": "قد يرتفع INR بسرعة فيزيد خطر النزيف."
+   },
+   "quote": {
+    "text": "Warfarin Monitor prothrombin time and INR It has been reported that sulfamethoxazole and trimethoprim may prolong the prothrombin time in patients who are receiving the anticoagulant warfarin (a CYP2C9 substrate).",
+    "fromDrug": "sulfamethoxazole-trimethoprim",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "warfarin",
+    "setId": "08500fcb-dbec-4ac2-91c3-189d27907ec0",
+    "labelDate": "20260717"
+   }
+  },
+  {
+   "id": "warfarin__ciprofloxacin",
+   "a": "warfarin",
+   "b": "ciprofloxacin",
+   "severity": "moderate",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Ciprofloxacin can reduce warfarin breakdown (CYP1A2 inhibition) and may affect gut bacteria that make vitamin K.",
+    "ar": "قد يقلّل السيبروفلوكساسين تفكيك الوارفارين (تثبيط CYP1A2) وقد يؤثر على بكتيريا الأمعاء المنتجة لفيتامين K."
+   },
+   "effect": {
+    "en": "Warfarin effect may increase; INR monitoring is usually discussed.",
+    "ar": "قد يزداد تأثير الوارفارين؛ وعادة يُناقَش مراقبة INR."
+   },
+   "quote": {
+    "text": "Monitor serum level  Warfarin Anticoagulant effect enhanced.",
+    "fromDrug": "ciprofloxacin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "warfarin",
+    "setId": "18414c5a-8153-44f7-b27a-90c290af0a23",
+    "labelDate": "20260327"
+   }
+  },
+  {
+   "id": "warfarin__carbamazepine",
+   "a": "warfarin",
+   "b": "carbamazepine",
+   "severity": "moderate",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Carbamazepine speeds up the liver enzymes that clear warfarin (enzyme induction).",
+    "ar": "يسرّع الكاربامازيبين إنزيمات الكبد التي تزيل الوارفارين (تحفيز الإنزيمات)."
+   },
+   "effect": {
+    "en": "Warfarin may work less well, raising clot risk.",
+    "ar": "قد يقلّ مفعول الوارفارين فيزيد خطر الجلطات."
+   },
+   "quote": {
+    "text": "… , voriconazole, zafirlukast aprepitant, bosentan, carbamazepine, phenobarbital, rifampin CYP1A2 acyclovir, allopurinol, caffeine, cimetidine, ciprofloxacin, disulfiram, enoxacin, famotidine, fluvoxamine, methoxsalen, mexiletine, norfloxacin, oral contraceptives, phenylpropanolamine, propafenone, propranolol, terbinafin …",
+    "fromDrug": "warfarin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "carbamazepine",
+    "setId": "2fb8b8d5-f643-4069-8e47-5eae31a8fbc8",
+    "labelDate": "20260629"
+   }
+  },
+  {
+   "id": "warfarin__rifampin",
+   "a": "warfarin",
+   "b": "rifampin",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Rifampin strongly speeds up the enzymes that clear warfarin (enzyme induction).",
+    "ar": "يسرّع الريفامبين بقوة الإنزيمات التي تزيل الوارفارين (تحفيز الإنزيمات)."
+   },
+   "effect": {
+    "en": "Warfarin can lose much of its effect, raising clot risk.",
+    "ar": "قد يفقد الوارفارين جزءًا كبيرًا من مفعوله فيزيد خطر الجلطات."
+   },
+   "quote": {
+    "text": "… repitant, bosentan, carbamazepine, phenobarbital, rifampin CYP1A2 acyclovir, allopurinol, caffeine, cimetidine, ciprofloxacin, disulfiram, enoxacin, famotidine, fluvoxamine, methoxsalen, mexiletine, norfloxacin, oral contraceptives, phenylpropanolamine, propafenone, propranolol, terbinafine, thiabendazole, ticlopidine, …",
+    "fromDrug": "warfarin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "rifampin",
+    "setId": "2fb8b8d5-f643-4069-8e47-5eae31a8fbc8",
+    "labelDate": "20260629"
+   }
+  },
+  {
+   "id": "aspirin__ibuprofen",
+   "a": "aspirin",
+   "b": "ibuprofen",
+   "severity": "moderate",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Ibuprofen can block the site where low-dose aspirin acts on platelets, and both irritate the stomach.",
+    "ar": "قد يحجب الإيبوبروفين موقع عمل الأسبرين على الصفيحات، وكلاهما يهيّج المعدة."
+   },
+   "effect": {
+    "en": "Aspirin's heart protection may be reduced and stomach bleeding risk rises.",
+    "ar": "قد تقلّ حماية الأسبرين للقلب ويرتفع خطر نزيف المعدة."
+   },
+   "quote": {
+    "text": "The clinical significance of this interaction is not known; however, as with other NSAIDs, concomitant administration of ibuprofen and aspirin is not generally recommended because of the potential for increased adverse effects.",
+    "fromDrug": "ibuprofen",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "aspirin",
+    "setId": "0cb73c19-a7cb-4ad9-9aa5-c24afb80d6d8",
+    "labelDate": "20260720"
+   }
+  },
+  {
+   "id": "clopidogrel__omeprazole",
+   "a": "clopidogrel",
+   "b": "omeprazole",
+   "severity": "moderate",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Omeprazole blocks the enzyme that turns clopidogrel into its active form (CYP2C19 inhibition).",
+    "ar": "يثبّط الأوميبرازول الإنزيم الذي يحوّل الكلوبيدوغريل إلى شكله الفعّال (تثبيط CYP2C19)."
+   },
+   "effect": {
+    "en": "Clopidogrel may protect less against clots.",
+    "ar": "قد تقلّ حماية الكلوبيدوغريل من الجلطات."
+   },
+   "quote": {
+    "text": "Omeprazole or Esomeprazole Avoid concomitant use of clopidogrel with omeprazole or esomeprazole.",
+    "fromDrug": "clopidogrel",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "omeprazole",
+    "setId": "0d010775-1160-4b2e-a928-563a02edd191",
+    "labelDate": "20250723"
+   }
+  },
+  {
+   "id": "clopidogrel__aspirin",
+   "a": "clopidogrel",
+   "b": "aspirin",
+   "severity": "moderate",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both block platelets in different ways (additive effect). This pair is often prescribed together on purpose.",
+    "ar": "كلاهما يثبّط الصفيحات بطريقتين مختلفتين (تأثير إضافي). وكثيرًا ما يُوصفان معًا عن قصد."
+   },
+   "effect": {
+    "en": "Higher bleeding risk that prescribers weigh against the benefit.",
+    "ar": "خطر نزيف أعلى يوازنه الطبيب مقابل الفائدة."
+   },
+   "quote": {
+    "text": "Other Antiplatelet Agents: Increases the risk of bleeding due to an additive effect.",
+    "fromDrug": "clopidogrel",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "antiplatelet",
+    "setId": "0d010775-1160-4b2e-a928-563a02edd191",
+    "labelDate": "20250723"
+   }
+  },
+  {
+   "id": "simvastatin__clarithromycin",
+   "a": "simvastatin",
+   "b": "clarithromycin",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Clarithromycin strongly blocks the enzyme that clears simvastatin (CYP3A4 inhibition).",
+    "ar": "يثبّط الكلاريثرومايسين بقوة الإنزيم الذي يزيل السيمفاستاتين (تثبيط CYP3A4)."
+   },
+   "effect": {
+    "en": "Simvastatin levels rise sharply, with risk of serious muscle damage (rhabdomyolysis).",
+    "ar": "ترتفع مستويات السيمفاستاتين بشدة مع خطر تلف عضلي خطير (انحلال الربيدات)."
+   },
+   "quote": {
+    "text": "… patic impairment. 4.5 Lomitapide, Lovastatin, and Simvastatin Concomitant administration of clarithromycin with lomitapide is contraindicated due to potential for markedly increased transaminases.",
+    "fromDrug": "clarithromycin",
+    "section": "Contraindications",
+    "match": "name",
+    "keyword": "simvastatin",
+    "setId": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+    "labelDate": "20261112"
+   }
+  },
+  {
+   "id": "simvastatin__amiodarone",
+   "a": "simvastatin",
+   "b": "amiodarone",
+   "severity": "moderate",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Amiodarone slows simvastatin breakdown (CYP3A4 inhibition).",
+    "ar": "يبطّئ الأميودارون تفكيك السيمفاستاتين (تثبيط CYP3A4)."
+   },
+   "effect": {
+    "en": "Higher simvastatin levels and muscle injury risk (myopathy).",
+    "ar": "مستويات أعلى من السيمفاستاتين وخطر أذى عضلي (اعتلال عضلي)."
+   },
+   "quote": {
+    "text": "Amiodarone, Dronedarone, Ranolazine, or Calcium Channel Blockers Clinical Impact: The risk of myopathy and rhabdomyolysis is increased by concomitant use of amiodarone, dronedarone, ranolazine, or calcium channel blockers with simvastatin.",
+    "fromDrug": "simvastatin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "amiodarone",
+    "setId": "0ccb324f-877d-4f32-a769-7cd1637b7fad",
+    "labelDate": "20260323"
+   }
+  },
+  {
+   "id": "simvastatin__verapamil",
+   "a": "simvastatin",
+   "b": "verapamil",
+   "severity": "moderate",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Verapamil slows simvastatin breakdown (CYP3A4 inhibition).",
+    "ar": "يبطّئ الفيراباميل تفكيك السيمفاستاتين (تثبيط CYP3A4)."
+   },
+   "effect": {
+    "en": "Higher simvastatin levels and muscle injury risk (myopathy).",
+    "ar": "مستويات أعلى من السيمفاستاتين وخطر أذى عضلي (اعتلال عضلي)."
+   },
+   "quote": {
+    "text": "Amiodarone, Dronedarone, Ranolazine, or Calcium Channel Blockers Clinical Impact: The risk of myopathy and rhabdomyolysis is increased by concomitant use of amiodarone, dronedarone, ranolazine, or calcium channel blockers with simvastatin.",
+    "fromDrug": "simvastatin",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "calcium channel blocker",
+    "setId": "0ccb324f-877d-4f32-a769-7cd1637b7fad",
+    "labelDate": "20260323"
+   }
+  },
+  {
+   "id": "atorvastatin__clarithromycin",
+   "a": "atorvastatin",
+   "b": "clarithromycin",
+   "severity": "moderate",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Clarithromycin slows atorvastatin breakdown (CYP3A4 inhibition).",
+    "ar": "يبطّئ الكلاريثرومايسين تفكيك الأتورفاستاتين (تثبيط CYP3A4)."
+   },
+   "effect": {
+    "en": "Higher atorvastatin levels and muscle injury risk (myopathy).",
+    "ar": "مستويات أعلى من الأتورفاستاتين وخطر أذى عضلي (اعتلال عضلي)."
+   },
+   "quote": {
+    "text": "… rhabdomyolysis with simvastatin, lovastatin, and atorvastatin; hypoglycemia and cardiac arrhythmias (e.g., torsades de pointes ) with disopyramide; and hypotension and acute kidney injury with calcium channel blockers metabolized by CYP3A4 (e.g., verapamil, amlodipine, diltiazem, nifedipine).",
+    "fromDrug": "clarithromycin",
+    "section": "Warnings and precautions",
+    "match": "name",
+    "keyword": "atorvastatin",
+    "setId": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+    "labelDate": "20261112"
+   }
+  },
+  {
+   "id": "digoxin__amiodarone",
+   "a": "digoxin",
+   "b": "amiodarone",
+   "severity": "major",
+   "terms": [],
+   "mechanism": {
+    "en": "Amiodarone reduces how fast digoxin leaves the body (P-glycoprotein inhibition).",
+    "ar": "يقلّل الأميودارون سرعة خروج الديجوكسين من الجسم (تثبيط P-glycoprotein)."
+   },
+   "effect": {
+    "en": "Digoxin can build up to toxic levels (nausea, vision changes, abnormal heart rhythm).",
+    "ar": "قد يتراكم الديجوكسين إلى مستويات سامة (غثيان، تغيّر الرؤية، اضطراب نظم القلب)."
+   },
+   "quote": {
+    "text": "Digoxin In patients receiving digoxin therapy, administration of oral amiodarone results in an increase in serum digoxin concentration.",
+    "fromDrug": "amiodarone",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "digoxin",
+    "setId": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "digoxin__verapamil",
+   "a": "digoxin",
+   "b": "verapamil",
+   "severity": "moderate",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Verapamil raises digoxin levels and both slow the heart's electrical conduction (additive effect).",
+    "ar": "يرفع الفيراباميل مستويات الديجوكسين وكلاهما يبطّئ التوصيل الكهربائي للقلب (تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Slow heart rate and digoxin toxicity are possible.",
+    "ar": "قد يحدث بطء في القلب وتسمّم بالديجوكسين."
+   },
+   "quote": {
+    "text": "Beta-adrenergic blockers and calcium channel blockers Additive effects on AV node conduction can result in bradycardia and advanced or complete heart block.",
+    "fromDrug": "digoxin",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "calcium channel blocker",
+    "setId": "2636527a-1ecd-455f-a928-19549ac83fa1",
+    "labelDate": "20260414"
+   }
+  },
+  {
+   "id": "digoxin__clarithromycin",
+   "a": "digoxin",
+   "b": "clarithromycin",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "Clarithromycin reduces how fast digoxin leaves the body (P-glycoprotein inhibition).",
+    "ar": "يقلّل الكلاريثرومايسين سرعة خروج الديجوكسين من الجسم (تثبيط P-glycoprotein)."
+   },
+   "effect": {
+    "en": "Digoxin levels may rise toward toxicity.",
+    "ar": "قد ترتفع مستويات الديجوكسين نحو التسمّم."
+   },
+   "quote": {
+    "text": "Some patients have shown clinical signs consistent with digoxin toxicity, including potentially fatal arrhythmias.",
+    "fromDrug": "clarithromycin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "digoxin",
+    "setId": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+    "labelDate": "20261112"
+   }
+  },
+  {
+   "id": "metoprolol__verapamil",
+   "a": "metoprolol",
+   "b": "verapamil",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both slow the heart rate and the heart's electrical conduction (additive effect).",
+    "ar": "كلاهما يبطّئ نبض القلب والتوصيل الكهربائي فيه (تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Very slow heart rate, heart block or low blood pressure are possible.",
+    "ar": "قد يحدث بطء شديد في القلب أو إحصار قلبي أو هبوط ضغط."
+   },
+   "quote": {
+    "text": "• Concomitant use of glycosides, clonidine, and diltiazem and verapamil with beta-blockers can increase the risk of bradycardia.",
+    "fromDrug": "metoprolol",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "verapamil",
+    "setId": "00940cc5-d2eb-4841-9138-de97d7b1c674",
+    "labelDate": "20260727"
+   }
+  },
+  {
+   "id": "metoprolol__amiodarone",
+   "a": "metoprolol",
+   "b": "amiodarone",
+   "severity": "moderate",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both slow the heart rate (additive effect).",
+    "ar": "كلاهما يبطّئ نبض القلب (تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Slow heart rate or low blood pressure are possible.",
+    "ar": "قد يحدث بطء في القلب أو هبوط في الضغط."
+   },
+   "quote": {
+    "text": "Drugs That Slow Heart Rate Concomitant use of drugs with depressant effects on the sinus and AV nodes (e.g., digoxin, beta blockers, verapamil, diltiazem, ivabradine, clonidine) can potentiate the electrophysiologic and hemodynamic effects of amiodarone, resulting in bradycardia, sinus arrest, and AV block.",
+    "fromDrug": "amiodarone",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "beta blocker",
+    "setId": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "sertraline__tramadol",
+   "a": "sertraline",
+   "b": "tramadol",
+   "severity": "major",
+   "terms": [
+    "serotonin"
+   ],
+   "mechanism": {
+    "en": "Both raise serotonin activity in the brain.",
+    "ar": "كلاهما يزيد نشاط السيروتونين في الدماغ."
+   },
+   "effect": {
+    "en": "Risk of serotonin syndrome and of seizures.",
+    "ar": "خطر متلازمة السيروتونين ونوبات الصرع."
+   },
+   "quote": {
+    "text": "The risk is increased with concomitant use of other serotonergic drugs (including triptans, tricyclic antidepressants, fentanyl, lithium, tramadol, meperidine, methadone, tryptophan, buspirone, amphetamines, and St.",
+    "fromDrug": "sertraline",
+    "section": "Warnings and precautions",
+    "match": "name",
+    "keyword": "tramadol",
+    "setId": "03e1f274-fa9a-4461-b7c9-31ba6428c107",
+    "labelDate": "20260330"
+   }
+  },
+  {
+   "id": "fluoxetine__tramadol",
+   "a": "fluoxetine",
+   "b": "tramadol",
+   "severity": "major",
+   "terms": [
+    "serotonin",
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Both raise serotonin activity, and fluoxetine blocks the enzyme that activates tramadol (CYP2D6 inhibition).",
+    "ar": "كلاهما يزيد نشاط السيروتونين، ويثبّط الفلوكسيتين الإنزيم الذي ينشّط الترامادول (تثبيط CYP2D6)."
+   },
+   "effect": {
+    "en": "Risk of serotonin syndrome and seizures; pain relief may also change.",
+    "ar": "خطر متلازمة السيروتونين والصرع، وقد يتغيّر أيضًا تسكين الألم."
+   },
+   "quote": {
+    "text": "Examples Quinidine, fluoxetine, paroxetine and bupropion Inhibitors of CYP3A4 Clinical Impact: The concomitant use of tramadol hydrochloride extended-release tablets and CYP3A4 inhibitors can increase the plasma concentration of tramadol and may result in a greater amount of metabolism via CYP2D6 and greater levels of …",
+    "fromDrug": "tramadol",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "fluoxetine",
+    "setId": "16053b28-c759-4914-93e6-2de0afe72445",
+    "labelDate": "20260702"
+   }
+  },
+  {
+   "id": "sertraline__sumatriptan",
+   "a": "sertraline",
+   "b": "sumatriptan",
+   "severity": "moderate",
+   "terms": [
+    "serotonin"
+   ],
+   "mechanism": {
+    "en": "Both act on serotonin pathways.",
+    "ar": "كلاهما يعمل على مسارات السيروتونين."
+   },
+   "effect": {
+    "en": "Possible serotonin syndrome, though it is uncommon with this pair.",
+    "ar": "احتمال متلازمة السيروتونين، رغم أنها غير شائعة مع هذا الزوج."
+   },
+   "quote": {
+    "text": "Other Serotonergic Drugs Clinical Impact: The concomitant use of serotonergic drugs with sertraline hydrochloride increases the risk of serotonin syndrome.",
+    "fromDrug": "sertraline",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "serotonergic",
+    "setId": "03e1f274-fa9a-4461-b7c9-31ba6428c107",
+    "labelDate": "20260330"
+   }
+  },
+  {
+   "id": "fluoxetine__linezolid",
+   "a": "fluoxetine",
+   "b": "linezolid",
+   "severity": "major",
+   "terms": [
+    "serotonin"
+   ],
+   "mechanism": {
+    "en": "Linezolid blocks the enzyme that breaks down serotonin (MAO inhibition) while fluoxetine raises serotonin.",
+    "ar": "يثبّط اللينيزوليد الإنزيم الذي يفكّك السيروتونين (تثبيط MAO) بينما يرفعه الفلوكسيتين."
+   },
+   "effect": {
+    "en": "Serious risk of serotonin syndrome.",
+    "ar": "خطر جدّي لمتلازمة السيروتونين."
+   },
+   "quote": {
+    "text": "… a patient who is being treated with MAOIs such as linezolid or intravenous methylene blue is also contraindicated because of an increased risk of serotonin syndrome. 4.2 Other Contraindications The use of fluoxetine tablets are contraindicated with the following: Pimozide  Thioridazine  Pimozide and thioridazine prolon …",
+    "fromDrug": "fluoxetine",
+    "section": "Contraindications",
+    "match": "name",
+    "keyword": "linezolid",
+    "setId": "09fb3100-1e06-4cdc-8016-7e4f5d097490",
+    "labelDate": "20260715"
+   }
+  },
+  {
+   "id": "sertraline__linezolid",
+   "a": "sertraline",
+   "b": "linezolid",
+   "severity": "major",
+   "terms": [
+    "serotonin"
+   ],
+   "mechanism": {
+    "en": "Linezolid blocks serotonin breakdown (MAO inhibition) while sertraline raises serotonin.",
+    "ar": "يثبّط اللينيزوليد تفكيك السيروتونين (تثبيط MAO) بينما يرفعه السيرترالين."
+   },
+   "effect": {
+    "en": "Serious risk of serotonin syndrome.",
+    "ar": "خطر جدّي لمتلازمة السيروتونين."
+   },
+   "quote": {
+    "text": "Intervention: Sertraline hydrochloride is contraindicated in patients taking MAOIs, including MAOIs such as linezolid or intravenous methylene blue.",
+    "fromDrug": "sertraline",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "linezolid",
+    "setId": "03e1f274-fa9a-4461-b7c9-31ba6428c107",
+    "labelDate": "20260330"
+   }
+  },
+  {
+   "id": "citalopram__ondansetron",
+   "a": "citalopram",
+   "b": "ondansetron",
+   "severity": "moderate",
+   "terms": [
+    "qt",
+    "serotonin"
+   ],
+   "mechanism": {
+    "en": "Both can lengthen the heart's recharge time (QT prolongation) and both affect serotonin.",
+    "ar": "كلاهما قد يطيل زمن إعادة شحن القلب (إطالة QT) وكلاهما يؤثر على السيروتونين."
+   },
+   "effect": {
+    "en": "Higher risk of an abnormal heart rhythm.",
+    "ar": "خطر أعلى لاضطراب نظم القلب."
+   },
+   "quote": {
+    "text": "7 DRUG INTERACTIONS 7.1 Serotonergic Drugs Serotonin syndrome (including altered mental status, autonomic instability, and neuromuscular symptoms) has been described following the concomitant use of 5-HT 3 receptor antagonists and other serotonergic drugs, including SSRIs and SNRIs.",
+    "fromDrug": "ondansetron",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "ssri",
+    "setId": "10afd68b-877f-4819-a314-39f2d56d5db9",
+    "labelDate": "20261112"
+   }
+  },
+  {
+   "id": "citalopram__amiodarone",
+   "a": "citalopram",
+   "b": "amiodarone",
+   "severity": "major",
+   "terms": [
+    "qt",
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both lengthen the heart's recharge time (QT prolongation, additive effect).",
+    "ar": "كلاهما يطيل زمن إعادة شحن القلب (إطالة QT، تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Risk of a dangerous heart rhythm (torsades de pointes).",
+    "ar": "خطر اضطراب نظم خطير (تورساد دي بوانت)."
+   },
+   "quote": {
+    "text": "… .g., quinidine, procainamide) or Class III (e.g., amiodarone, sotalol) antiarrhythmic medications, antipsychotic medications (e.g., chlorpromazine, thioridazine), antibiotics (e.g., gatifloxacin, moxifloxacin), or any other class of medications known to prolong the QTc interval (e.g., pentamidine, levomethadyl acetate, …",
+    "fromDrug": "citalopram",
+    "section": "Warnings and precautions",
+    "match": "name",
+    "keyword": "amiodarone",
+    "setId": "04766f1d-7a69-49ed-8fd3-1a6305505d47",
+    "labelDate": "20260204"
+   }
+  },
+  {
+   "id": "citalopram__omeprazole",
+   "a": "citalopram",
+   "b": "omeprazole",
+   "severity": "minor",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Omeprazole can slow citalopram breakdown (CYP2C19 inhibition).",
+    "ar": "قد يبطّئ الأوميبرازول تفكيك السيتالوبرام (تثبيط CYP2C19)."
+   },
+   "effect": {
+    "en": "Citalopram levels may rise somewhat.",
+    "ar": "قد ترتفع مستويات السيتالوبرام قليلًا."
+   },
+   "quote": {
+    "text": "Citalopram Clinical Impact: Increased exposure of citalopram leading to an increased risk of QT prolongation.",
+    "fromDrug": "omeprazole",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "citalopram",
+    "setId": "062800b1-790a-41c3-a8be-94143d2c7fb6",
+    "labelDate": "20260801"
+   }
+  },
+  {
+   "id": "lisinopril__spironolactone",
+   "a": "lisinopril",
+   "b": "spironolactone",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both make the kidneys keep potassium (additive effect).",
+    "ar": "كلاهما يجعل الكلى تحتفظ بالبوتاسيوم (تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Potassium can rise too high (hyperkalemia), which affects heart rhythm.",
+    "ar": "قد يرتفع البوتاسيوم كثيرًا (فرط بوتاسيوم الدم)، وهذا يؤثر على نظم القلب."
+   },
+   "quote": {
+    "text": "Potassium-sparing diuretics (spironolactone, amiloride, triamterene, and others) can increase the risk of hyperkalemia.",
+    "fromDrug": "lisinopril",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "spironolactone",
+    "setId": "03a497fe-fb09-4b2c-8ee0-2019600192b8",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "lisinopril__potassium-chloride",
+   "a": "lisinopril",
+   "b": "potassium-chloride",
+   "severity": "moderate",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Lisinopril reduces potassium loss while the supplement adds potassium.",
+    "ar": "يقلّل الليزينوبريل فقدان البوتاسيوم بينما يضيفه المكمّل."
+   },
+   "effect": {
+    "en": "Risk of high potassium (hyperkalemia).",
+    "ar": "خطر ارتفاع البوتاسيوم (فرط بوتاسيوم الدم)."
+   },
+   "quote": {
+    "text": "… e concomitant use of potassium-sparing diuretics, potassium supplements and/or potassium-containing salt substitutes. 5.6 Hepatic Failure ACE inhibitors have been associated with a syndrome that starts with cholestatic jaundice or hepatitis and progresses to fulminant hepatic necrosis and sometimes death.",
+    "fromDrug": "lisinopril",
+    "section": "Warnings and precautions",
+    "match": "class",
+    "keyword": "potassium supplement",
+    "setId": "03a497fe-fb09-4b2c-8ee0-2019600192b8",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "spironolactone__potassium-chloride",
+   "a": "spironolactone",
+   "b": "potassium-chloride",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Spironolactone keeps potassium in the body while the supplement adds more.",
+    "ar": "يحافظ السبيرونولاكتون على البوتاسيوم في الجسم بينما يضيف المكمّل المزيد."
+   },
+   "effect": {
+    "en": "Risk of dangerously high potassium (hyperkalemia).",
+    "ar": "خطر ارتفاع خطير في البوتاسيوم (فرط بوتاسيوم الدم)."
+   },
+   "quote": {
+    "text": "… inistration of a potassium-sparing diuretic (e.g. spironolactone, triamterene, amiloride) (see OVERDOSAGE ).",
+    "fromDrug": "potassium-chloride",
+    "section": "Contraindications",
+    "match": "name",
+    "keyword": "spironolactone",
+    "setId": "030b8852-258d-435d-8bf4-8d7d591c1c8a",
+    "labelDate": "20261026"
+   }
+  },
+  {
+   "id": "lisinopril__ibuprofen",
+   "a": "lisinopril",
+   "b": "ibuprofen",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "NSAIDs reduce blood flow to the kidneys and blunt the effect of ACE inhibitors.",
+    "ar": "تقلّل مضادات الالتهاب تدفق الدم للكلى وتضعف تأثير مثبطات الإنزيم المحوّل."
+   },
+   "effect": {
+    "en": "Blood pressure control may weaken and kidney function can worsen.",
+    "ar": "قد يضعف ضبط الضغط وقد تتراجع وظيفة الكلى."
+   },
+   "quote": {
+    "text": "… IONS Diuretics: Excessive drop in blood pressure  NSAIDS: Increased risk of renal impairment and loss of antihypertensive efficacy  Dual inhibition of the renin-angiotensin system: Increased risk of renal impairment, hypotension and hyperkalemia  Lithium: Symptoms of lithium toxicity  Gold: Nitritoid reactions have bee …",
+    "fromDrug": "lisinopril",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "nsaid",
+    "setId": "03a497fe-fb09-4b2c-8ee0-2019600192b8",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "lithium__hydrochlorothiazide",
+   "a": "lithium",
+   "b": "hydrochlorothiazide",
+   "severity": "major",
+   "terms": [],
+   "mechanism": {
+    "en": "Thiazide diuretics make the kidneys hold on to lithium.",
+    "ar": "تجعل مدرات البول الثيازيدية الكلى تحتفظ بالليثيوم."
+   },
+   "effect": {
+    "en": "Lithium can rise to toxic levels (tremor, confusion).",
+    "ar": "قد يرتفع الليثيوم إلى مستويات سامة (رجفة، تشوّش)."
+   },
+   "quote": {
+    "text": "Diuretic agents reduce the renal clearance of lithium and greatly increase the risk of lithium toxicity.",
+    "fromDrug": "hydrochlorothiazide",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "lithium",
+    "setId": "02a481cb-ad80-41bb-82d3-c237b00ed8d7",
+    "labelDate": "20250515"
+   }
+  },
+  {
+   "id": "lithium__ibuprofen",
+   "a": "lithium",
+   "b": "ibuprofen",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "NSAIDs reduce how much lithium the kidneys clear.",
+    "ar": "تقلّل مضادات الالتهاب كمية الليثيوم التي تطرحها الكلى."
+   },
+   "effect": {
+    "en": "Lithium levels may rise toward toxicity.",
+    "ar": "قد ترتفع مستويات الليثيوم نحو التسمّم."
+   },
+   "quote": {
+    "text": "Thus, when ibuprofen and lithium are administered concurrently, subjects should be observed carefully for signs of lithium toxicity.",
+    "fromDrug": "ibuprofen",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "lithium",
+    "setId": "0cb73c19-a7cb-4ad9-9aa5-c24afb80d6d8",
+    "labelDate": "20260720"
+   }
+  },
+  {
+   "id": "lithium__lisinopril",
+   "a": "lithium",
+   "b": "lisinopril",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "ACE inhibitors reduce how much lithium the kidneys clear.",
+    "ar": "تقلّل مثبطات الإنزيم المحوّل كمية الليثيوم التي تطرحها الكلى."
+   },
+   "effect": {
+    "en": "Lithium levels may rise toward toxicity.",
+    "ar": "قد ترتفع مستويات الليثيوم نحو التسمّم."
+   },
+   "quote": {
+    "text": "… f renal impairment, hypotension and hyperkalemia  Lithium: Symptoms of lithium toxicity  Gold: Nitritoid reactions have been reported  Concomitant mTOR inhibitor or neprilysin inhibitor use may increase angioedema risk  7.1 Diuretics Initiation of lisinopril in patients on diuretics may result in excessive reduction of …",
+    "fromDrug": "lisinopril",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "lithium",
+    "setId": "03a497fe-fb09-4b2c-8ee0-2019600192b8",
+    "labelDate": "20261111"
+   }
+  },
+  {
+   "id": "sildenafil__isosorbide-mononitrate",
+   "a": "sildenafil",
+   "b": "isosorbide-mononitrate",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both widen blood vessels through the same pathway (nitric oxide / cGMP, additive effect).",
+    "ar": "كلاهما يوسّع الأوعية الدموية عبر المسار نفسه (أكسيد النيتريك / cGMP، تأثير إضافي)."
+   },
+   "effect": {
+    "en": "Blood pressure can drop severely. Labels list this combination as contraindicated.",
+    "ar": "قد ينخفض الضغط بشدة. تذكر النشرات هذا الجمع كموانع استعمال."
+   },
+   "quote": {
+    "text": "WARNINGS Amplification of the vasodilatory effects of isosorbide mononitrate by sildenafil can result in severe hypotension.",
+    "fromDrug": "isosorbide-mononitrate",
+    "section": "Warnings",
+    "match": "name",
+    "keyword": "sildenafil",
+    "setId": "21bd9824-537d-4bcd-8093-1270df52c29c",
+    "labelDate": "20261026"
+   }
+  },
+  {
+   "id": "methotrexate__sulfamethoxazole-trimethoprim",
+   "a": "methotrexate",
+   "b": "sulfamethoxazole-trimethoprim",
+   "severity": "major",
+   "terms": [
+    "additive"
+   ],
+   "mechanism": {
+    "en": "Both block folate use by cells (additive effect), and the kidneys clear methotrexate more slowly.",
+    "ar": "كلاهما يعيق استخدام الخلايا للفولات (تأثير إضافي)، وتطرح الكلى الميثوتريكسات ببطء أكبر."
+   },
+   "effect": {
+    "en": "Higher risk of bone marrow suppression (low blood counts).",
+    "ar": "خطر أعلى لتثبيط نخاع العظم (انخفاض تعداد الدم)."
+   },
+   "quote": {
+    "text": "Methotrexate Avoid concurrent use Sulfonamides can also displace methotrexate from plasma protein binding sites and can compete with the renal transport of methotrexate, thus increasing free methotrexate concentrations.",
+    "fromDrug": "sulfamethoxazole-trimethoprim",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "methotrexate",
+    "setId": "08500fcb-dbec-4ac2-91c3-189d27907ec0",
+    "labelDate": "20260717"
+   }
+  },
+  {
+   "id": "methotrexate__ibuprofen",
+   "a": "methotrexate",
+   "b": "ibuprofen",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "NSAIDs can slow how fast the kidneys clear methotrexate.",
+    "ar": "قد تبطّئ مضادات الالتهاب سرعة طرح الكلى للميثوتريكسات."
+   },
+   "effect": {
+    "en": "Methotrexate levels and side effects may increase.",
+    "ar": "قد ترتفع مستويات الميثوتريكسات وآثاره الجانبية."
+   },
+   "quote": {
+    "text": "This may indicate that they could enhance the toxicity of methotrexate.",
+    "fromDrug": "ibuprofen",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "methotrexate",
+    "setId": "0cb73c19-a7cb-4ad9-9aa5-c24afb80d6d8",
+    "labelDate": "20260720"
+   }
+  },
+  {
+   "id": "methotrexate__omeprazole",
+   "a": "methotrexate",
+   "b": "omeprazole",
+   "severity": "minor",
+   "terms": [],
+   "mechanism": {
+    "en": "Proton pump inhibitors may slow methotrexate clearance, mainly at high doses.",
+    "ar": "قد تبطّئ مثبطات مضخة البروتون طرح الميثوتريكسات، خاصة بالجرعات العالية."
+   },
+   "effect": {
+    "en": "Methotrexate levels may rise.",
+    "ar": "قد ترتفع مستويات الميثوتريكسات."
+   },
+   "quote": {
+    "text": "• Interaction with Methotrexate: Concomitant use with PPIs may elevate and/or prolong serum concentrations of methotrexate and/or its metabolite, possibly leading to toxicity.",
+    "fromDrug": "omeprazole",
+    "section": "Warnings and precautions",
+    "match": "name",
+    "keyword": "methotrexate",
+    "setId": "062800b1-790a-41c3-a8be-94143d2c7fb6",
+    "labelDate": "20260801"
+   }
+  },
+  {
+   "id": "ciprofloxacin__calcium-carbonate",
+   "a": "ciprofloxacin",
+   "b": "calcium-carbonate",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "Calcium binds ciprofloxacin in the gut so less is absorbed (chelation).",
+    "ar": "يرتبط الكالسيوم بالسيبروفلوكساسين في الأمعاء فيُمتص منه أقل (تشكّل معقّدات)."
+   },
+   "effect": {
+    "en": "The antibiotic may work less well. Labels discuss separating the times they are taken.",
+    "ar": "قد يقلّ مفعول المضاد الحيوي. وتتحدث النشرات عن الفصل بين أوقات تناولهما."
+   },
+   "quote": {
+    "text": "… ug(s) Affecting Pharmacokinetics of Ciprofloxacin Antacids, Sucralfate, Multivitamins and Other Products Containing Multivalent Cations (magnesium/aluminum antacids; polymeric phosphate binders (for example, sevelamer, lanthanum carbonate); sucralfate;",
+    "fromDrug": "ciprofloxacin",
+    "section": "Drug interactions",
+    "match": "class",
+    "keyword": "antacid",
+    "setId": "18414c5a-8153-44f7-b27a-90c290af0a23",
+    "labelDate": "20260327"
+   }
+  },
+  {
+   "id": "levothyroxine__calcium-carbonate",
+   "a": "levothyroxine",
+   "b": "calcium-carbonate",
+   "severity": "moderate",
+   "terms": [],
+   "mechanism": {
+    "en": "Calcium binds levothyroxine in the gut so less is absorbed.",
+    "ar": "يرتبط الكالسيوم بالليفوثيروكسين في الأمعاء فيُمتص منه أقل."
+   },
+   "effect": {
+    "en": "Thyroid treatment may become less effective.",
+    "ar": "قد يقلّ مفعول علاج الغدة الدرقية."
+   },
+   "quote": {
+    "text": "Drug or Drug Class Effect Phosphate Binders (e.g., calcium carbonate, ferrous sulfate, sevelamer, lanthanum) Phosphate binders may bind to levothyroxine.",
+    "fromDrug": "levothyroxine",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "calcium carbonate",
+    "setId": "01d2c8c9-db54-4002-8f79-4ec396531024",
+    "labelDate": "20260918"
+   }
+  },
+  {
+   "id": "theophylline__ciprofloxacin",
+   "a": "theophylline",
+   "b": "ciprofloxacin",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Ciprofloxacin blocks the enzyme that clears theophylline (CYP1A2 inhibition).",
+    "ar": "يثبّط السيبروفلوكساسين الإنزيم الذي يزيل الثيوفيلين (تثبيط CYP1A2)."
+   },
+   "effect": {
+    "en": "Theophylline can reach toxic levels (seizures, abnormal heart rhythm).",
+    "ar": "قد يبلغ الثيوفيلين مستويات سامة (صرع، اضطراب نظم القلب)."
+   },
+   "quote": {
+    "text": "… f hypotensive and sedative effects of tizanidine  Theophylline Avoid Use (Plasma Exposure Likely to be Increased and Prolonged) Concurrent administration of ciprofloxacin with theophylline may result in increased risk of a patient developing central nervous system (CNS) or other adverse reactions.",
+    "fromDrug": "ciprofloxacin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "theophylline",
+    "setId": "18414c5a-8153-44f7-b27a-90c290af0a23",
+    "labelDate": "20260327"
+   }
+  },
+  {
+   "id": "carbamazepine__clarithromycin",
+   "a": "carbamazepine",
+   "b": "clarithromycin",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Clarithromycin blocks the enzyme that clears carbamazepine (CYP3A4 inhibition).",
+    "ar": "يثبّط الكلاريثرومايسين الإنزيم الذي يزيل الكاربامازيبين (تثبيط CYP3A4)."
+   },
+   "effect": {
+    "en": "Carbamazepine can rise to toxic levels (dizziness, unsteadiness).",
+    "ar": "قد يرتفع الكاربامازيبين إلى مستويات سامة (دوخة، عدم ثبات)."
+   },
+   "quote": {
+    "text": "Increased serum concentrations of carbamazepine were observed in clinical trials with clarithromycin.",
+    "fromDrug": "clarithromycin",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "carbamazepine",
+    "setId": "1d328f5d-73c1-4df7-a3df-71d0e0221181",
+    "labelDate": "20261112"
+   }
+  },
+  {
+   "id": "rifampin__ethinyl-estradiol",
+   "a": "rifampin",
+   "b": "ethinyl-estradiol",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Rifampin speeds up the enzymes that clear contraceptive hormones (enzyme induction).",
+    "ar": "يسرّع الريفامبين الإنزيمات التي تزيل هرمونات منع الحمل (تحفيز الإنزيمات)."
+   },
+   "effect": {
+    "en": "The pill may fail to prevent pregnancy.",
+    "ar": "قد تفشل الحبوب في منع الحمل."
+   },
+   "quote": {
+    "text": "Examples Aprepitant, barbiturates, bosentan, carbamazepine, efavirenz, felbamate, griseofulvin, oxcarbazepine, phenytoin, rifampin, rifabutin, rufinamide, topiramate, products containing St.",
+    "fromDrug": "ethinyl-estradiol",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "rifampin",
+    "setId": "3d87d9a4-860a-4ea7-a993-0f4adf1789da",
+    "labelDate": "20260130"
+   }
+  },
+  {
+   "id": "carbamazepine__ethinyl-estradiol",
+   "a": "carbamazepine",
+   "b": "ethinyl-estradiol",
+   "severity": "major",
+   "terms": [
+    "cyp450"
+   ],
+   "mechanism": {
+    "en": "Carbamazepine speeds up the enzymes that clear contraceptive hormones (enzyme induction).",
+    "ar": "يسرّع الكاربامازيبين الإنزيمات التي تزيل هرمونات منع الحمل (تحفيز الإنزيمات)."
+   },
+   "effect": {
+    "en": "The pill may fail to prevent pregnancy.",
+    "ar": "قد تفشل الحبوب في منع الحمل."
+   },
+   "quote": {
+    "text": "Examples Aprepitant, barbiturates, bosentan, carbamazepine, efavirenz, felbamate, griseofulvin, oxcarbazepine, phenytoin, rifampin, rifabutin, rufinamide, topiramate, products containing St.",
+    "fromDrug": "ethinyl-estradiol",
+    "section": "Drug interactions",
+    "match": "name",
+    "keyword": "carbamazepine",
+    "setId": "3d87d9a4-860a-4ea7-a993-0f4adf1789da",
+    "labelDate": "20260130"
+   }
+  }
+ ]
+}
