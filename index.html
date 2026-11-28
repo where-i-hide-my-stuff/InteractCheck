@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light" data-text="md">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>تداخل · InteractCheck</title>
+    <meta name="claude:viewport-fit-sides" content="cover" />
+    <meta name="description" content="أداة تعليمية مجانية لفحص التداخلات المحتملة بين الأدوية، بالعربية والإنجليزية، مع اقتباسات من نشرات FDA. Free educational drug interaction checker with FDA label quotes." />
+    <meta name="theme-color" content="#1B4965" />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" />
+    <script>
+      // Apply saved or system theme before first paint (storage may be blocked).
+      (function () {
+        var d = document.documentElement, get = function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+        var t = get("ic-theme"), s = get("ic-text"), l = get("ic-lang");
+        if (t !== "light" && t !== "dark" && t !== "contrast") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        d.dataset.theme = t;
+        if (s === "sm" || s === "md" || s === "lg") d.dataset.text = s;
+        if (l === "en") { d.lang = "en"; d.dir = "ltr"; }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "تداخل · InteractCheck",
+        "description": "Free educational tool that lists possible interactions between medicines, with quotes from FDA drug labels. For education only.",
+        "inLanguage": ["ar", "en"],
+        "audience": [
+          { "@type": "MedicalAudience", "audienceType": "Pharmacy and medical students" },
+          { "@type": "PeopleAudience", "audienceType": "Patients and caregivers" }
+        ],
+        "isAccessibleForFree": true,
+        "about": { "@type": "MedicalEntity", "name": "Drug interactions" }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>تداخل · InteractCheck needs JavaScript. For education only. This does not replace a pharmacist or doctor.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

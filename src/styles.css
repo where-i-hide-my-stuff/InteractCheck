@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------
+   Themes. 60% base (bg/surface/border), 30% brand (primary/secondary),
+   10% accent (the "Check interactions" action only).
+   Severity colours *-text are for words; the plain ones are for lines and icons
+   (non-text, 3:1). All pairs are checked by src/test/contrast.test.ts.
+   ------------------------------------------------------------------ */
+:root,
+:root[data-theme="light"] {
+  --bg: #f7f9fa; --surface: #ffffff; --border: #e3e9ed;
+  --text: #1e293b; --muted: #52606d;
+  --primary: #1b4965; --primary-hover: #153b53; --primary-fg: #ffffff;
+  --secondary: #2d7f70;
+  --accent: #b94e34; --accent-hover: #a3442c; --accent-fg: #ffffff;
+  --focus: #1b4965;
+  --sev-minor: #2b6cb0; --sev-moderate: #b7791f; --sev-major: #c53030; --sev-none: #52606d;
+  --sev-minor-text: #2b6cb0; --sev-moderate-text: #8a5a12; --sev-major-text: #c53030; --sev-none-text: #52606d;
+  --banner: #fdf3e1; --banner-fg: #6b4a10;
+  --bw: 1px; --link-w: 3px;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f1a22; --surface: #162430; --border: #2a3b48;
+  --text: #e2e8ee; --muted: #a3b1bd;
+  --primary: #8dc0e0; --primary-hover: #a6cfe8; --primary-fg: #0f1a22;
+  --secondary: #63c2b0;
+  --accent: #e8866a; --accent-hover: #efa088; --accent-fg: #0f1a22;
+  --focus: #a6cfe8;
+  --sev-minor: #86b6ec; --sev-moderate: #e3b45a; --sev-major: #f28b82; --sev-none: #a3b1bd;
+  --sev-minor-text: #86b6ec; --sev-moderate-text: #e3b45a; --sev-major-text: #f28b82; --sev-none-text: #a3b1bd;
+  --banner: #3a2e12; --banner-fg: #f3dfaa;
+  --bw: 1px; --link-w: 3px;
+  color-scheme: dark;
+}
+:root[data-theme="contrast"] {
+  --bg: #000000; --surface: #000000; --border: #ffffff;
+  --text: #ffffff; --muted: #e8e8e8;
+  --primary: #ffffff; --primary-hover: #e8e8e8; --primary-fg: #000000;
+  --secondary: #ffffff;
+  --accent: #ffe14d; --accent-hover: #fff07a; --accent-fg: #000000;
+  --focus: #ffe14d;
+  --sev-minor: #9ccbff; --sev-moderate: #ffd166; --sev-major: #ff9a9a; --sev-none: #e8e8e8;
+  --sev-minor-text: #9ccbff; --sev-moderate-text: #ffd166; --sev-major-text: #ff9a9a; --sev-none-text: #e8e8e8;
+  --banner: #000000; --banner-fg: #ffe14d;
+  --bw: 2px; --link-w: 4px;
+  color-scheme: dark;
+}
+
+/* Text size A- / A / A+ : everything is in rem, so the root size scales the site. */
+:root[data-text="sm"] { font-size: 93.75%; }
+:root[data-text="md"] { font-size: 100%; }
+:root[data-text="lg"] { font-size: 118.75%; }
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-bg font-sans text-text antialiased;
+    line-height: 1.6;
+  }
+  html[lang="ar"] body { @apply font-ar; line-height: 1.75; }
+  h1, h2, h3 { text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+  [data-theme="contrast"] a { text-decoration: underline; }
+  [hidden] { display: none !important; }
+  /* Medicine names stay in Latin script and left-to-right inside Arabic text. */
+  .drug-name { unicode-bidi: isolate; }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-5xl;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-transparent px-4 font-semibold transition-[background-color,transform,box-shadow] duration-150 ease-out;
+  }
+  .btn:active:not(:disabled) { transform: scale(0.97); }
+  .btn:disabled { @apply cursor-not-allowed opacity-60; }
+  .btn-primary { @apply bg-primary text-primary-fg hover:bg-primary-hover; }
+  .btn-accent { @apply bg-accent text-accent-fg hover:bg-accent-hover; }
+  .btn-ghost { @apply border-border bg-surface text-text hover:border-primary; }
+  .link { @apply font-medium text-primary underline decoration-1 underline-offset-4 hover:decoration-2; }
+  .eyebrow { @apply text-sm font-semibold text-secondary; }
+  [data-theme="contrast"] .btn-ghost { @apply border-text; }
+  .chip {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-border bg-bg px-4 text-text;
+  }
+  [data-theme="contrast"] .chip { @apply border-text; }
+}
+
+/* ---------- The memorable element: chip — link — chip ---------- */
+.pair-line {
+  flex: 1 1 auto;
+  min-width: 2.5rem;
+  height: 0;
+  border-top-width: var(--link-w);
+  transform-origin: left center;
+}
+[dir="rtl"] .pair-line { transform-origin: right center; }
+.pair-line.sev-major { border-top-style: solid; border-top-width: calc(var(--link-w) + 2px); border-color: var(--sev-major); }
+.pair-line.sev-moderate { border-top-style: dashed; border-color: var(--sev-moderate); }
+.pair-line.sev-minor { border-top-style: dotted; border-color: var(--sev-minor); }
+.pair-line.sev-none { border-top-style: none; }
+
+/* Phones: chips stack, so the link runs vertically between them (same line styles). */
+@media (max-width: 639px) {
+  .pair-line { flex: none; min-width: 0; width: 0; height: 2.75rem; border-top-width: 0 !important; border-inline-start-width: var(--link-w); transform-origin: center top !important; }
+  .pair-line.sev-major { border-inline-start-style: solid; border-inline-start-width: calc(var(--link-w) + 2px); }
+  .pair-line.sev-moderate { border-inline-start-style: dashed; }
+  .pair-line.sev-minor { border-inline-start-style: dotted; }
+  .results-anim .pair-line { animation-name: draw-in-y; }
+}
+@keyframes draw-in-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+/* One orchestrated moment: links draw in, cards appear in severity order. */
+@keyframes draw-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes card-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.results-anim .pair-card { animation: card-in 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i, 0) * 70ms); }
+.results-anim .pair-line { animation: draw-in 0.5s cubic-bezier(0.65, 0, 0.35, 1) both; animation-delay: calc(var(--i, 0) * 70ms + 120ms); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Print / save as PDF ---------- */
+.print-only { display: none; }
+@media print {
+  :root, :root[data-theme] {
+    --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --border: #999;
+    --sev-minor: #000; --sev-moderate: #000; --sev-major: #000;
+    --sev-minor-text: #000; --sev-moderate-text: #000; --sev-major-text: #000; --sev-none-text: #000;
+  }
+  .no-print { display: none !important; }
+  .print-only { display: block; }
+  .pair-card { break-inside: avoid; box-shadow: none !important; }
+  .results-anim .pair-card, .results-anim .pair-line { animation: none !important; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; word-break: break-all; }
+  body { font-size: 11pt; }
+}
