@@ -133,12 +133,12 @@ export function Feedback() {
           {t.notConfigured}
         </p>
       )}
-      <form onSubmit={submit} noValidate className="grid max-w-xl gap-5">
-        <div className="grid gap-1.5">
+      <form onSubmit={submit} noValidate className="grid w-full max-w-xl gap-5">
+        <div className="grid min-w-0 gap-1.5">
           <label htmlFor="fb-name" className="font-semibold">{t.name}</label>
-          <input id="fb-name" autoComplete="name" maxLength={80} value={name} onChange={(e) => setName(e.target.value)} className="min-h-[48px] rounded-lg border border-border bg-surface px-4 focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-focus" />
+          <input id="fb-name" autoComplete="name" maxLength={80} value={name} onChange={(e) => setName(e.target.value)} className="min-h-[48px] w-full min-w-0 rounded-lg border border-field bg-surface px-4 focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-focus" />
         </div>
-        <div className="grid gap-1.5">
+        <div className="grid min-w-0 gap-1.5">
           <label htmlFor="fb-msg" className="font-semibold">{t.message}</label>
           <textarea
             id="fb-msg"
@@ -154,7 +154,7 @@ export function Feedback() {
               if (error && e.target.value.trim()) setError("");
             }}
             onBlur={() => !msg.trim() && msg.length > 0 && setError(t.messageRequired)}
-            className={cn("rounded-lg border bg-surface px-4 py-3 focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-focus", error ? "border-sev-major" : "border-border")}
+            className={cn("w-full min-w-0 rounded-lg border bg-surface px-4 py-3 focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-focus", error ? "border-sev-major" : "border-field")}
           />
           <p id="fb-msg-err" className="min-h-[1.25rem] text-sm font-medium text-sev-major-text" aria-live="polite">{error}</p>
           <p id="fb-msg-warn" className="text-sm font-medium text-sev-moderate-text" aria-live="polite">{mentionsDrug ? t.healthWarning : ""}</p>

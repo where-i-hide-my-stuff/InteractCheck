@@ -33,7 +33,7 @@ export function Library() {
       <PageTitle title={t.libTitle} lead={t.libLead} />
       <div className="mb-6 max-w-md">
         <label htmlFor="lib-filter" className="mb-2 block font-semibold">{t.libFilter}</label>
-        <input id="lib-filter" type="search" value={q} onChange={(e) => setQ(e.target.value)} maxLength={60} className="min-h-[48px] w-full rounded-lg border border-border bg-surface px-4 text-text focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-focus" />
+        <input id="lib-filter" type="search" value={q} onChange={(e) => setQ(e.target.value)} maxLength={60} className="min-h-[48px] w-full rounded-lg border border-field bg-surface px-4 text-text focus:border-primary focus:outline-none focus-visible:outline-[3px] focus-visible:outline-focus" />
         <p className="mt-2 text-sm text-muted" aria-live="polite">{t.libCount(list.length)}</p>
       </div>
       <div className="grid gap-8">
@@ -122,7 +122,7 @@ export function DrugPage({ id }: { id: string }) {
             {pairs.map((p) => {
               const other = DATA.byId[p.a === id ? p.b : p.a];
               return (
-                <li key={p.id} className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-border bg-surface px-4 py-3">
+                <li key={p.id} className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-field bg-surface px-4 py-3">
                   <SeverityBadge severity={p.severity} />
                   <Link to={{ page: "drug", param: other.id }} className="link"><bdi dir="ltr">{other.generic}</bdi></Link>
                   <span className="text-sm text-muted">{p.effect[lang]}</span>
@@ -139,7 +139,7 @@ export function DrugPage({ id }: { id: string }) {
           <p className="mb-3 text-sm text-muted">
             <bdi dir="ltr">{d.label.title}</bdi> · {t.labelDate}: <span dir="ltr">{fmtLabelDate(d.label.labelDate)}</span>
           </p>
-          <div lang="en" dir="ltr" className="max-h-[28rem] overflow-auto whitespace-pre-line rounded-lg border border-border bg-surface p-4 text-start font-mono text-sm leading-relaxed" tabIndex={0} aria-label={d.label.section}>
+          <div lang="en" dir="ltr" className="max-h-[28rem] overflow-auto whitespace-pre-line rounded-lg border border-field bg-surface p-4 text-start font-mono text-sm leading-relaxed" tabIndex={0} aria-label={d.label.section}>
             {d.label.text}
           </div>
           {d.label.truncated && <p className="mt-2 text-sm text-muted">{t.truncatedNote}</p>}

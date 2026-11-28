@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 
 const css = readFileSync(new URL("../styles.css", import.meta.url), "utf8");
 function tokens(theme: string): Record<string, string> {
-  const re = theme === "light" ? /:root,\s*:root\[data-theme="light"\]\s*\{([^}]*)\}/ : new RegExp(`:root\\[data-theme="${theme}"\\]\\s*\\{([^}]*)\\}`);
+  const re = theme === "clinical" ? /:root,\s*:root\[data-theme="clinical"\]\s*\{([^}]*)\}/ : new RegExp(`:root\\[data-theme="${theme}"\\]\\s*\\{([^}]*)\\}`);
   const body = css.match(re)?.[1] ?? "";
   return Object.fromEntries([...body.matchAll(/--([\w-]+):\s*(#[0-9a-fA-F]{6})/g)].map((m) => [m[1], m[2]]));
 }
@@ -22,13 +22,15 @@ const TEXT_PAIRS: [string, string][] = [
   ["primary", "surface"], ["primary", "bg"], ["secondary", "surface"], ["secondary", "bg"],
   ["primary-fg", "primary"], ["primary-fg", "primary-hover"], ["accent-fg", "accent"], ["accent-fg", "accent-hover"],
   ["sev-minor-text", "surface"], ["sev-moderate-text", "surface"], ["sev-major-text", "surface"], ["sev-none-text", "surface"],
-  ["banner-fg", "banner"],
+  ["banner-fg", "banner"], ["text", "soft"], ["text", "panel"], ["muted", "soft"], ["muted", "panel"],
+  ["sev-minor-text", "bg"], ["sev-moderate-text", "bg"], ["sev-major-text", "bg"],
+  ["sev-minor-text", "soft"], ["sev-moderate-text", "soft"], ["sev-major-text", "soft"],
 ];
 const GRAPHIC_PAIRS: [string, string][] = [
-  ["sev-minor", "surface"], ["sev-moderate", "surface"], ["sev-major", "surface"], ["focus", "bg"], ["focus", "surface"],
+  ["sev-minor", "surface"], ["sev-moderate", "surface"], ["sev-major", "surface"], ["focus", "bg"], ["focus", "surface"], ["field", "surface"], ["field", "bg"],
 ];
 
-describe.each(["light", "dark", "contrast"])("theme %s", (theme) => {
+describe.each(["clinical", "teal", "violet", "sage", "sand", "contrast"])("theme %s", (theme) => {
   const t = tokens(theme);
   it("defines every token used", () => {
     for (const [a, b] of [...TEXT_PAIRS, ...GRAPHIC_PAIRS]) {

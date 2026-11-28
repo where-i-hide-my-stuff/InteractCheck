@@ -1,7 +1,8 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { STRINGS, type Lang, type Strings } from "@/i18n/strings";
 
-export type Theme = "light" | "dark" | "contrast";
+export const THEMES = ["clinical", "teal", "violet", "sage", "sand", "contrast"] as const;
+export type Theme = (typeof THEMES)[number];
 export type TextSize = "sm" | "md" | "lg";
 
 /** localStorage that never throws (private windows, blocked site data). */
@@ -23,14 +24,25 @@ export const storage = {
   },
 };
 
-const isTheme = (v: unknown): v is Theme => v === "light" || v === "dark" || v === "contrast";
+const isTheme = (v: unknown): v is Theme => typeof v === "string" && (THEMES as readonly string[]).includes(v);
 const isSize = (v: unknown): v is TextSize => v === "sm" || v === "md" || v === "lg";
 
 function initialTheme(): Theme {
+  // Light themes only: first visit always gets Clinical Blue.
   const saved = storage.get<unknown>("ic-theme");
-  if (isTheme(saved)) return saved;
-  return typeof window !== "undefined" && window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  return isTheme(saved) ? saved : "clinical";
 }
+
+/** Brand (30%) colour per theme, used for the browser bar and the theme swatches. */
+export const THEME_SWATCH: Record<Theme, [string, string, string]> = {
+  clinical: ["#f6f5f4", "#1b4965", "#2d7f70"],
+  teal: ["#faf8f5", "#163b46", "#7b3f6e"],
+  violet: ["#f6f5f4", "#4a4678", "#2d7f70"],
+  sage: ["#f4f6f2", "#2a4a33", "#1f4e79"],
+  sand: ["#f8f4ee", "#1e3a5f", "#2d7f70"],
+  contrast: ["#ffffff", "#000000", "#0b4fd6"],
+};
+const THEME_BRAND = Object.fromEntries(Object.entries(THEME_SWATCH).map(([k, v]) => [k, v[1]])) as Record<Theme, string>;
 
 interface Prefs {
   lang: Lang;
@@ -60,7 +72,7 @@ export function PrefsProvider({ children }: { children: ReactNode }) {
   }, [lang]);
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#1B4965" : theme === "dark" ? "#0F1A22" : "#000000");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_BRAND[theme]);
     storage.set("ic-theme", theme);
   }, [theme]);
   useEffect(() => {

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import * as Popover from "@radix-ui/react-popover";
 import { Menu, SlidersHorizontal, X } from "lucide-react";
 import { DATA } from "@/lib/data";
-import { usePrefs, type TextSize, type Theme } from "@/lib/prefs";
+import { THEMES, THEME_SWATCH, usePrefs, type TextSize } from "@/lib/prefs";
 import { Link, useRouter, type Page } from "@/lib/router";
 import { cn } from "./ui";
 import { fill } from "@/i18n/strings";
@@ -11,7 +11,15 @@ const NAV: Exclude<Page, "drug" | "notfound">[] = ["check", "library", "guide", 
 
 function DisplaySettings() {
   const { t, theme, setTheme, size, setSize } = usePrefs();
-  const themes: Theme[] = ["light", "dark", "contrast"];
+  const storageOk = (() => {
+    try {
+      localStorage.setItem("ic-probe", "1");
+      localStorage.removeItem("ic-probe");
+      return true;
+    } catch {
+      return false;
+    }
+  })();
   const sizes: { id: TextSize; label: string }[] = [
     { id: "sm", label: "A−" },
     { id: "md", label: "A" },
@@ -30,16 +38,20 @@ function DisplaySettings() {
           align="end"
           sideOffset={8}
           collisionPadding={16}
-          className="z-50 w-72 rounded-xl border border-border bg-surface p-4 text-text shadow-xl"
+          className="z-50 max-h-[80vh] w-80 overflow-auto rounded-xl border border-border bg-surface p-4 text-text shadow-xl"
           dir={document.documentElement.dir as "ltr" | "rtl"}
         >
           <fieldset>
             <legend className="mb-2 text-sm font-semibold">{t.theme}</legend>
             <div className="grid gap-1.5">
-              {themes.map((th) => (
-                <label key={th} className={cn("flex min-h-[44px] cursor-pointer items-center gap-3 rounded-md border px-3", theme === th ? "border-primary" : "border-border")}>
+              {THEMES.map((th) => (
+                <label key={th} className={cn("flex min-h-[48px] cursor-pointer items-center gap-3 rounded-lg border px-3", theme === th ? "border-primary shadow-[inset_0_0_0_1px_var(--primary)]" : "border-border")}>
                   <input type="radio" name="theme" value={th} checked={theme === th} onChange={() => setTheme(th)} className="h-4 w-4 accent-[var(--primary)]" />
-                  <span className={cn("h-4 w-4 rounded-full border border-border", th === "light" && "bg-[#f7f9fa]", th === "dark" && "bg-[#0f1a22]", th === "contrast" && "bg-black outline outline-2 outline-[#ffe14d]")} aria-hidden="true" />
+                  <span className="flex" aria-hidden="true">
+                    {THEME_SWATCH[th].map((c, i) => (
+                      <span key={i} className="-me-1 h-4 w-4 rounded-full border border-black/20" style={{ background: c }} />
+                    ))}
+                  </span>
                   {t.themes[th]}
                 </label>
               ))}
@@ -49,13 +61,14 @@ function DisplaySettings() {
             <legend className="mb-2 text-sm font-semibold">{t.textSize}</legend>
             <div className="grid grid-cols-3 gap-1.5" dir="ltr">
               {sizes.map((s) => (
-                <label key={s.id} className={cn("flex min-h-[44px] cursor-pointer items-center justify-center rounded-md border font-semibold", size === s.id ? "border-primary" : "border-border")}>
+                <label key={s.id} className={cn("flex min-h-[48px] cursor-pointer items-center justify-center rounded-lg border font-semibold", size === s.id ? "border-primary" : "border-border")}>
                   <input type="radio" name="size" value={s.id} checked={size === s.id} onChange={() => setSize(s.id)} className="sr-only" aria-label={t.textSizes[s.id]} />
                   <span aria-hidden="true" className={cn(s.id === "sm" && "text-sm", s.id === "lg" && "text-lg")}>{s.label}</span>
                 </label>
               ))}
             </div>
           </fieldset>
+          {!storageOk && <p className="mt-3 text-sm text-muted">{t.noStorage}</p>}
         </Popover.Content>
       </Popover.Portal>
     </Popover.Root>
