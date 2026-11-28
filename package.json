@@ -12,7 +12,8 @@
     "test": "vitest run",
     "e2e": "node e2e/check.mjs",
     "data:fetch": "NODE_USE_ENV_PROXY=1 node scripts/fetch-labels.mjs",
-    "data:build": "node scripts/build-interactions.mjs"
+    "data:build": "node scripts/build-interactions.mjs",
+    "build:gh": "tsc -b && vite build --base=/InteractCheck/ && cp dist/index.html dist/404.html && touch dist/.nojekyll"
   },
   "dependencies": {
     "@radix-ui/react-popover": "1.1.2",
