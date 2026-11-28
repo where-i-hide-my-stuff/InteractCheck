@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace YOUR-DOMAIN once the site has a public address.
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://where-i-hide-my-stuff.github.io/InteractCheck/sitemap.xml
