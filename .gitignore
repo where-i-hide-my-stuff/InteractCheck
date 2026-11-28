@@ -5,3 +5,4 @@ preview
 scripts/cache
 *.tsbuildinfo
 *.log
+e2e/shots
